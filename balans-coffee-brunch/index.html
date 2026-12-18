@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balans Coffee Speciality &amp; Brunch — Gdańsk, ul. Ogarna 123</title>
+  <meta name="description" content="Balans Coffee Speciality & Breakfast & Brunch on ul. Ogarna 123, Gdańsk. Rated 4.7★ (2,011 Google reviews) and 4.9/5 on Tripadvisor (#11 of 896). Specialty coffee, matcha & brunch." />
+  <meta property="og:title" content="Balans Coffee Speciality & Brunch — ul. Ogarna 123, Gdańsk" />
+  <meta property="og:description" content="Top-rated Gdańsk Old Town specialty coffee & brunch café. Verified 4.7★ Google (2,011) & 4.9★ Tripadvisor. Concept demo in PL, EN & SV." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Balans Coffee Speciality & Breakfast & Brunch",
+    "servesCuisine": "Coffee, Breakfast, Brunch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Ogarna 123",
+      "addressLocality": "Gdańsk",
+      "addressCountry": "PL"
+    },
+    "sameAs": ["https://www.instagram.com/balans_gdansk/"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "2011"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --oat: #F6F3EC;
+      --oat-deep: #EBE4D6;
+      --white: #FFFFFF;
+      --espresso: #261E19;
+      --roast: #6B574A;
+      --matcha: #5D7052;
+      --matcha-soft: #E9EFE5;
+      --line: #DFD7C8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--oat);
+      color: var(--espresso);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    .demo-ribbon {
+      background: var(--espresso);
+      color: var(--oat);
+      font-size: 12px;
+      padding: 8px 16px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .demo-ribbon button {
+      background: transparent; border: 1px solid rgba(246,243,236,0.3); color: var(--oat);
+      border-radius: 4px; padding: 2px 8px; cursor: pointer;
+    }
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(246,243,236,0.92); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: 1080px; margin: 0 auto; padding: 14px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--espresso); }
+    .brand-word { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 700; letter-spacing: 0.04em; line-height: 1; }
+    .brand-sub { font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--roast); display: block; }
+    .nav-links { display: none; gap: 24px; font-size: 13.5px; font-weight: 500; }
+    .nav-links a { color: var(--roast); text-decoration: none; }
+    .nav-links a:hover { color: var(--espresso); }
+    .lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--white); }
+    .lang-switch button {
+      border: 0; background: transparent; padding: 5px 10px; font-size: 12px; font-weight: 600; color: var(--roast); cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--espresso); color: var(--oat); }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 18px; }
+    .hero { padding: 48px 0 42px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; gap: 28px; align-items: center; }
+    .pill {
+      display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: 0.12em;
+      text-transform: uppercase; padding: 5px 12px; border-radius: 999px;
+      background: var(--matcha-soft); color: var(--matcha);
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(38px, 6.5vw, 62px);
+      font-weight: 700; line-height: 1.02; margin: 14px 0 16px;
+    }
+    h1 em { font-style: italic; font-weight: 500; color: var(--matcha); }
+    .lead { color: var(--roast); font-size: 16.5px; max-width: 52ch; margin: 0 0 24px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 20px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+      text-decoration: none; border: 1px solid var(--espresso);
+    }
+    .btn-dark { background: var(--espresso); color: var(--oat); }
+    .btn-light { background: var(--white); color: var(--espresso); border-color: var(--line); }
+    .editorial-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .score-strip {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+      padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--line);
+    }
+    .score-num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; font-weight: 700; line-height: 1; }
+    .score-sub { font-size: 12px; color: var(--roast); margin-top: 4px; }
+    .detail-row { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; padding: 7px 0; border-bottom: 1px solid var(--oat); }
+    .detail-row span { color: var(--roast); }
+    .detail-row strong { text-align: right; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    .eyebrow { font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--matcha); font-weight: 600; }
+    h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(30px, 4.5vw, 44px); margin: 6px 0 12px; line-height: 1.08; }
+    .note-box {
+      background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--matcha);
+      padding: 10px 14px; border-radius: 8px; font-size: 13px; color: var(--roast); margin-bottom: 20px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tab-btn {
+      background: var(--white); border: 1px solid var(--line); color: var(--roast);
+      padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--espresso); color: var(--oat); border-color: var(--espresso); }
+    .board-grid { display: grid; gap: 14px; }
+    .item-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 18px;
+      display: flex; justify-content: space-between; gap: 14px; align-items: flex-start;
+    }
+    .item-name { font-weight: 600; font-size: 15.5px; margin: 0 0 4px; }
+    .item-desc { font-size: 13.5px; color: var(--roast); margin: 0 0 8px; }
+    .diet { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--matcha-soft); color: var(--matcha); }
+    .price-tbc { font-size: 12.5px; font-weight: 600; color: var(--roast); background: var(--oat); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+    .notes-grid { display: grid; gap: 16px; }
+    .roast-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+    footer { padding: 30px 0 40px; font-size: 13px; color: var(--roast); }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--white); border-top: 1px solid var(--line);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar a { text-align: center; text-decoration: none; font-weight: 600; font-size: 13px; padding: 10px; border-radius: 999px; }
+    @media (min-width: 780px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
+      .board-grid { grid-template-columns: 1fr 1fr; }
+      .notes-grid { grid-template-columns: repeat(3, 1fr); }
+      .mobile-bar { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230B0F17%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%2338BDF8%22>G</text></svg>" />
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span data-i18n="ribbon">Concept Demo prepared for Balans Coffee Speciality &amp; Brunch — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').style.display='none'">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <circle cx="17" cy="17" r="15" fill="none" stroke="#261E19" stroke-width="1.5"/>
+          <path d="M17 7v20M10 17h14" stroke="#5D7052" stroke-width="1.5"/>
+          <circle cx="17" cy="17" r="4" fill="#261E19"/>
+        </svg>
+        <div>
+          <span class="brand-word">BALANS</span>
+          <span class="brand-sub">Speciality Coffee &amp; Brunch</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#board" data-i18n="navMenu">Coffee &amp; Brunch</a>
+        <a href="#craft" data-i18n="navCraft">Brew &amp; Matcha</a>
+        <a href="#visit" data-i18n="navVisit">Ogarna 123</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="active" data-lang="en">EN</button>
+        <button type="button" data-lang="pl">PL</button>
+        <button type="button" data-lang="sv">SV</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill" data-i18n="badge">ul. Ogarna 123 • Gdańsk Old Town</span>
+          <h1 data-i18n="heroTitle">Slow mornings, <em>speciality</em> coffee &amp; warm bagels.</h1>
+          <p class="lead" data-i18n="heroLead">One of Gdańsk’s highest-rated breakfast and brunch cafés — crafted espresso, ceremonial matcha, and fresh morning plates on leafy ul. Ogarna.</p>
+          <div class="btn-row">
+            <a class="btn btn-dark" href="#board" data-i18n="ctaMenu">View Sample Brunch Board</a>
+            <a class="btn btn-light" href="https://www.instagram.com/balans_gdansk/" target="_blank" rel="noopener">Instagram @balans_gdansk</a>
+          </div>
+        </div>
+
+        <aside class="editorial-card">
+          <div class="score-strip">
+            <div>
+              <div class="score-num">4.7 ★</div>
+              <div class="score-sub" data-i18n="gRev">2,011 Google reviews</div>
+            </div>
+            <div>
+              <div class="score-num">4.9 / 5</div>
+              <div class="score-sub" data-i18n="taRev">395 Tripadvisor (#11 of 896)</div>
+            </div>
+          </div>
+          <div class="detail-row"><span data-i18n="lblAddr">Address</span><strong>ul. Ogarna 123, Gdańsk</strong></div>
+          <div class="detail-row"><span data-i18n="lblHours">Hours</span><strong data-i18n="hoursTbc">Owner to confirm hours</strong></div>
+          <div class="detail-row"><span data-i18n="lblSeat">Seating</span><strong data-i18n="seatTbc">Walk-in / owner to confirm booking</strong></div>
+          <div class="detail-row"><span data-i18n="lblIg">Instagram</span><strong><a href="https://www.instagram.com/balans_gdansk/" target="_blank" rel="noopener" style="color:var(--matcha);text-decoration:none">@balans_gdansk</a></strong></div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="board">
+      <div class="container">
+        <div class="eyebrow" data-i18n="boardEye">All-Day Morning Menu</div>
+        <h2 data-i18n="boardTitle">Sample Coffee, Matcha &amp; Brunch Board</h2>
+        <div class="note-box" data-i18n="boardNote">Sample menu — owner to confirm seasonal bagels, brunch plates, roast origins &amp; exact PLN prices.</div>
+        <div class="tabs" id="balansTabs"></div>
+        <div class="board-grid" id="balansGrid"></div>
+      </div>
+    </section>
+
+    <section id="craft">
+      <div class="container">
+        <div class="eyebrow" data-i18n="craftEye">Why Guests Love Balans</div>
+        <h2 data-i18n="craftTitle">Three pillars of the morning ritual</h2>
+        <div class="notes-grid">
+          <div class="roast-card">
+            <h3 style="margin:0 0 6px" data-i18n="c1t">Speciality Espresso &amp; Filter</h3>
+            <p style="margin:0;font-size:14px;color:var(--roast)" data-i18n="c1d">Rotating single-origin beans dialled in for flat whites, V60 pour-overs, and crisp batch brews. Plant milks available (owner to confirm lineup).</p>
+          </div>
+          <div class="roast-card">
+            <h3 style="margin:0 0 6px" data-i18n="c2t">Ceremonial Matcha Bar</h3>
+            <p style="margin:0;font-size:14px;color:var(--roast)" data-i18n="c2d">Whisked to order — hot or iced matcha lattes and seasonal botanical specials designed for slow Old Town mornings.</p>
+          </div>
+          <div class="roast-card">
+            <h3 style="margin:0 0 6px" data-i18n="c3t">Fresh Bagels &amp; Brunch Plates</h3>
+            <p style="margin:0;font-size:14px;color:var(--roast)" data-i18n="c3d">Balanced savoury and sweet breakfast plates with clear vegetarian and plant-based options.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="eyebrow" data-i18n="visitEye">Visit Us</div>
+        <h2 data-i18n="visitTitle">ul. Ogarna 123, Gdańsk</h2>
+        <p style="color:var(--roast);max-width:56ch;margin:0 0 18px" data-i18n="visitDesc">Set on one of Gdańsk Main Town’s prettiest historic streets — parallel to ul. Długa and two minutes from the Golden Gate.</p>
+        <a class="btn btn-dark" href="https://maps.google.com/?q=Balans+Coffee+ul.+Ogarna+123+Gdansk" target="_blank" rel="noopener" data-i18n="openMaps">Open in Google Maps</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Balans Coffee Speciality &amp; Breakfast &amp; Brunch</strong> • ul. Ogarna 123, Gdańsk • Concept demo built with verified public ratings &amp; sample placeholders.
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="#board" style="background:var(--espresso);color:var(--oat)" data-i18n="mobMenu">Sample Menu</a>
+    <a href="https://maps.google.com/?q=Balans+Coffee+ul.+Ogarna+123+Gdansk" target="_blank" rel="noopener" style="background:var(--oat);color:var(--espresso)" data-i18n="mobMap">Directions</a>
+  </div>
+
+  <script>
+    const I18N = {
+      en: {
+        ribbon: "Concept Demo prepared for Balans Coffee Speciality & Brunch — built with verified public info & sample placeholders.",
+        navMenu: "Coffee & Brunch", navCraft: "Brew & Matcha", navVisit: "Ogarna 123",
+        badge: "ul. Ogarna 123 • Gdańsk Old Town",
+        heroTitle: "Slow mornings, speciality coffee & warm bagels.",
+        heroLead: "One of Gdańsk’s highest-rated breakfast and brunch cafés — crafted espresso, ceremonial matcha, and fresh morning plates on leafy ul. Ogarna.",
+        ctaMenu: "View Sample Brunch Board",
+        gRev: "2,011 Google reviews", taRev: "395 Tripadvisor (#11 of 896)",
+        lblAddr: "Address", lblHours: "Hours", hoursTbc: "Owner to confirm hours",
+        lblSeat: "Seating", seatTbc: "Walk-in / owner to confirm booking", lblIg: "Instagram",
+        boardEye: "All-Day Morning Menu", boardTitle: "Sample Coffee, Matcha & Brunch Board",
+        boardNote: "Sample menu — owner to confirm seasonal bagels, brunch plates, roast origins & exact PLN prices.",
+        craftEye: "Why Guests Love Balans", craftTitle: "Three pillars of the morning ritual",
+        c1t: "Speciality Espresso & Filter", c1d: "Rotating single-origin beans dialled in for flat whites, V60 pour-overs, and crisp batch brews. Plant milks available (owner to confirm lineup).",
+        c2t: "Ceremonial Matcha Bar", c2d: "Whisked to order — hot or iced matcha lattes and seasonal botanical specials designed for slow Old Town mornings.",
+        c3t: "Fresh Bagels & Brunch Plates", c3d: "Balanced savoury and sweet breakfast plates with clear vegetarian and plant-based options.",
+        visitEye: "Visit Us", visitTitle: "ul. Ogarna 123, Gdańsk",
+        visitDesc: "Set on one of Gdańsk Main Town’s prettiest historic streets — parallel to ul. Długa and two minutes from the Golden Gate.",
+        openMaps: "Open in Google Maps", mobMenu: "Sample Menu", mobMap: "Directions"
+      },
+      pl: {
+        ribbon: "Wersja koncepcyjna dla Balans Coffee Speciality & Brunch — zweryfikowane dane publiczne i przykładowe menu.",
+        navMenu: "Kawa i Brunch", navCraft: "Przelewy i Matcha", navVisit: "Ogarna 123",
+        badge: "ul. Ogarna 123 • Główne Miasto Gdańsk",
+        heroTitle: "Spokojne poranki, kawa speciality i ciepłe bajgle.",
+        heroLead: "Jedna z najwyżej ocenianych kawiarni śniadaniowych w Gdańsku — kawa speciality, ceremonialna matcha i świeże brunchowe talerze na ul. Ogarnej.",
+        ctaMenu: "Zobacz przykładowe menu",
+        gRev: "2 011 opinii w Google", taRev: "395 opinii Tripadvisor (#11 z 896)",
+        lblAddr: "Adres", lblHours: "Godziny", hoursTbc: "Do potwierdzenia przez właściciela",
+        lblSeat: "Stoliki", seatTbc: "Bez rezerwacji / do potwierdzenia", lblIg: "Instagram",
+        boardEye: "Śniadania i kawa przez cały dzień", boardTitle: "Przykładowa Karta Kawy i Brunchu",
+        boardNote: "Przykładowe menu — właściciel potwierdza sezonowe bajgle, pochodzenie ziaren i ceny w PLN.",
+        craftEye: "Za co goście kochają Balans", craftTitle: "Trzy filary porannego rytuału",
+        c1t: "Kawa Speciality i Przelewy", c1d: "Rotujące ziarna single origin pod flat white, V60 i przelew dnia. Napoje roślinne do potwierdzenia przez lokal.",
+        c2t: "Bar Ceremonialnej Matchy", c2d: "Ubijana na świeżo matcha na ciepło i na zimno oraz sezonowe napoje autorskie.",
+        c3t: "Świeże Bajgle i Talerze Brunchowe", c3d: "Zbalansowane śniadania na słono i na słodko z czytelnymi opcjami wege.",
+        visitEye: "Odwiedź nas", visitTitle: "ul. Ogarna 123, Gdańsk",
+        visitDesc: "Na jednej z najpiękniejszych uliczek Głównego Miasta — równolegle do ul. Długiej, dwie minuty od Złotej Bramy.",
+        openMaps: "Otwórz w Google Maps", mobMenu: "Menu", mobMap: "Nawiguj"
+      },
+      sv: {
+        ribbon: "Konceptdemo för Balans Coffee Speciality & Brunch — verifierad offentlig info och exempelmeny.",
+        navMenu: "Kaffe & Brunch", navCraft: "Brygg & Matcha", navVisit: "Ogarna 123",
+        badge: "ul. Ogarna 123 • Gdańsk Gamla stan",
+        heroTitle: "Lugna morgnar, specialkaffe och varma bagels.",
+        heroLead: "Ett av Gdańsks högst rankade frukost- och brunchkaféer — specialkaffe, ceremoniell matcha och fräscha morgonrätter på ul. Ogarna.",
+        ctaMenu: "Se exempelmeny",
+        gRev: "2 011 Google-recensioner", taRev: "395 Tripadvisor (#11 av 896)",
+        lblAddr: "Adress", lblHours: "Öppettider", hoursTbc: "Bekräftas av ägaren",
+        lblSeat: "Sittplatser", seatTbc: "Drop-in / bekräftas av ägaren", lblIg: "Instagram",
+        boardEye: "Frukost & Specialkaffe", boardTitle: "Exempelmeny: Kaffe, Matcha & Brunch",
+        boardNote: "Exempelmeny — ägaren bekräftar säsongens bagels, kaffebönor och exakta PLN-priser.",
+        craftEye: "Därför älskar gäster Balans", craftTitle: "Tre pelare i morgonritualen",
+        c1t: "Specialkaffe & Handbryggt", c1d: "Roterande single-origin-bönor för flat white, V60 och bryggkaffe.",
+        c2t: "Ceremoniell Matchabar", c2d: "Vispad på beställning — varm eller iskall matcha latte och säsongens specialer.",
+        c3t: "Färska Bagels & Brunch", c3d: "Välbalanserade frukosträtter med tydliga vegetariska och växtbaserade alternativ.",
+        visitEye: "Hitta hit", visitTitle: "ul. Ogarna 123, Gdańsk",
+        visitDesc: "På en av Gamla stans vackraste gator — parallellt med ul. Długa, två minuter från Gyllene porten.",
+        openMaps: "Öppna i Google Maps", mobMenu: "Meny", mobMap: "Vägbeskrivning"
+      }
+    };
+
+    const BOARD = {
+      brunch: {
+        label: { en: "Bagels & Brunch", pl: "Bajgle i Brunch", sv: "Bagels & Brunch" },
+        items: [
+          { name: { en: "Smoked Salmon & Cream Cheese Bagel", pl: "Bajgiel z wędzonym łososiem", sv: "Bagel med rökt lax & färskost" }, desc: { en: "Toasted artisan bagel, herb cream cheese, capers, pickled red onion & dill.", pl: "Chrupiący bajgiel, serek ziołowy, kapary, piklowana cebula i koperek.", sv: "Rostad bagel, örtfärskost, kapris, picklad rödlök och dill." }, diet: "Pescatarian" },
+          { name: { en: "Avocado & Poached Eggs Sourdough", pl: "Tost na zakwasie z awokado i jajkiem", sv: "Surdegstoast med avokado & pocherat ägg" }, desc: { en: "Smashed avocado, chili flakes, lemon zest & toasted seeds.", pl: "Pasta z awokado, płatki chili, skórka z cytryny i prażone pestki.", sv: "Mosad avokado, chiliflakes, citronzest och rostade frön." }, diet: "Vegetarian" },
+          { name: { en: "Turkish-Style Whipped Yogurt Eggs", pl: "Jajka po turecku z jogurtem", sv: "Turkiska ägg med vispad yoghurt" }, desc: { en: "Garlicky Greek yogurt, spiced butter oil & warm country bread.", pl: "Kremowy jogurt z czosnkiem, masło z przyprawami i ciepłe pieczywo.", sv: "Vitlöksyoghurt, kryddat smör och varmt lantbröd." }, diet: "Vegetarian" },
+          { name: { en: "Warm Berry & Ricotta Granola Bowl", pl: "Miska z granolą, ricottą i owocami", sv: "Granolaskål med ricotta & bär" }, desc: { en: "House-baked oat granola, seasonal fruit & honey drizzle.", pl: "Domowa granola owsiana, owoce sezonowe i miód.", sv: "Hembakad havregranola, säsongens bär och honung." }, diet: "Vegetarian" }
+        ]
+      },
+      coffee: {
+        label: { en: "Speciality Coffee", pl: "Kawa Speciality", sv: "Specialkaffe" },
+        items: [
+          { name: { en: "Flat White (Double Ristretto)", pl: "Flat White (Podwójne Ristretto)", sv: "Flat White (Dubbel Ristretto)" }, desc: { en: "Velvety micro-foam over rotating speciality espresso.", pl: "Aksamitna mleczna pianka na rotującym ziarnie speciality.", sv: "Sammetslen mikroskum på roterande specialespresso." }, diet: "Oat / Cow" },
+          { name: { en: "V60 Pour-Over", pl: "Przelew V60", sv: "Handbryggd V60" }, desc: { en: "Hand-brewed single-origin filter — floral & stone-fruit notes.", pl: "Ręcznie parzona kawa jednorodna — nuty kwiatowe i owocowe.", sv: "Handbryggt single-origin — blommiga och fruktiga toner." }, diet: "Vegan" },
+          { name: { en: "Iced Espresso Tonic", pl: "Espresso Tonic na lodzie", sv: "Iskall Espresso Tonic" }, desc: { en: "Double shot over crisp tonic water and orange peel.", pl: "Podwójne espresso z rześkim tonikiem i skórką pomarańczy.", sv: "Dubbel espresso över tonic och apelsinskal." }, diet: "Vegan" }
+        ]
+      },
+      matcha: {
+        label: { en: "Matcha & Tea", pl: "Matcha i Herbaty", sv: "Matcha & Te" },
+        items: [
+          { name: { en: "Ceremonial Matcha Latte", pl: "Ceremonialna Matcha Latte", sv: "Ceremoniell Matcha Latte" }, desc: { en: "Hand-whisked Japanese green tea, served hot or over ice.", pl: "Ręcznie ubijana japońska matcha, na ciepło lub na zimno.", sv: "Handvispad japansk matcha, varm eller med is." }, diet: "Plant milk option" },
+          { name: { en: "Iced Mango / Strawberry Matcha", pl: "Matcha owocowa na lodzie", sv: "Iskall fruktmatcha" }, desc: { en: "Layered seasonal fruit purée, oat milk & ceremonial matcha.", pl: "Warstwowe purée owocowe, napój owsiany i ceremonialna matcha.", sv: "Säsongens fruktpuré, havredryck och ceremoniell matcha." }, diet: "Vegan" }
+        ]
+      }
+    };
+
+    let lang = 'en', activeTab = 'brunch';
+    function renderBoard() {
+      document.getElementById('balansTabs').innerHTML = Object.entries(BOARD).map(([k, v]) =>
+        `<button type="button" class="tab-btn ${k === activeTab ? 'active' : ''}" onclick="setTab('${k}')">${v.label[lang]}</button>`
+      ).join('');
+      const tbc = lang === 'pl' ? 'Cena: do potw.' : lang === 'sv' ? 'Pris: TBC' : 'Price: TBC';
+      document.getElementById('balansGrid').innerHTML = BOARD[activeTab].items.map(it => `
+        <article class="item-card">
+          <div>
+            <h3 class="item-name">${it.name[lang]}</h3>
+            <p class="item-desc">${it.desc[lang]}</p>
+            <span class="diet">${it.diet}</span>
+          </div>
+          <span class="price-tbc">${tbc}</span>
+        </article>
+      `).join('');
+    }
+    window.setTab = (k) => { activeTab = k; renderBoard(); };
+    function setLang(l) {
+      lang = l; document.documentElement.lang = l;
+      document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n]; });
+      renderBoard();
+    }
+    document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    setLang('en');
+  </script>
+</body>
+</html>

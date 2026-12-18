@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-18",
+  "batch": "Batch 1 (Ranks 1-5, Gdańsk Old Town)",
+  "audience_context": {
+    "flights_gdn": "Direct year-round flights into Gdańsk (GDN) led by London (#1), Oslo (#2), and Copenhagen (#3), plus 8 Norwegian cities, 4 Swedish, 3 Danish, 2 Finnish, 10+ UK/Irish cities, and DACH/Benelux hubs (Frankfurt, Hamburg, Munich, Amsterdam).",
+    "roads_and_rail": "Domestic weekenders arrive via S7 expressway (Warsaw–Gdańsk ~3.5h), A1 motorway (Łódź/Toruń/Silesia), and PKP Intercity Pendolino (~2h30 from Warsaw), plus Stena Line/Polferries Baltic ferry traffic from Sweden."
+  },
+  "lanes": [
+    {
+      "rank": 1,
+      "slug": "turystyczny-bar-mleczny",
+      "prospect": "Turystyczny Bar Mleczny",
+      "lane": "Milk Bar / Modern Polish Canteen",
+      "studied_competitors": [
+        {
+          "name": "Gdański Bowke (Gdańsk)",
+          "url": "https://gdanskibowke.com/en/",
+          "strength": "Immediate PL/EN/DE language switcher in the header targeting Gdańsk's top German, UK, and Polish walk-in traffic."
+        },
+        {
+          "name": "Pyra Bar (Gdańsk / Poznań / Gdynia)",
+          "url": "https://pyrabar.pl/",
+          "strength": "Playful brand personality, instant location/menu jump, and prominent phone/address block above the fold."
+        }
+      ],
+      "takeaways": [
+        "Tourists searching 'milk bar Gdansk' or 'cheap Polish food Old Town' bounce immediately when hit with an SSL certificate warning or Polish-only menu.",
+        "A fast, scannable daily-tray menu with clear PL/EN/DE dish descriptions (explaining żurek, pierogi, kotlet schabowy) removes counter hesitation and speeds up queues.",
+        "Putting verified ratings (4.4★ / 9,942 Google reviews) and one-tap Google Maps directions above the fold captures high-intent mobile walkers on ul. Szeroka."
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "labeerynt-craft-beer",
+      "prospect": "Labeerynt Craft Beer Pub",
+      "lane": "Craft Beer Pub / Multitap Cellar",
+      "studied_competitors": [
+        {
+          "name": "Pułapka (Gdańsk, via OnTap)",
+          "url": "https://pulapka.ontap.pl/",
+          "strength": "Live tap-board UX showing tap number, brewery, style, ABV/Plato, pour sizes (0.3L/0.5L), and 'last updated' freshness badge."
+        },
+        {
+          "name": "Brovarnia Gdańsk",
+          "url": "https://brovarnia.pl/",
+          "strength": "Strong atmospheric heritage storytelling ('XVII w. Spichrz') paired with seasonal group-booking CTAs."
+        }
+      ],
+      "takeaways": [
+        "Craft beer drinkers (especially Norwegian, Swedish, Danish, and UK weekenders) choose where to drink by checking the tap list on mobile before walking over.",
+        "Replacing a hijacked recipe-blog domain with an owned, filterable JSON tap board (by style, ABV, IBU) + tasting-flight explainer immediately matches Pułapka's utility while owning the brand.",
+        "Adding a NO (Norwegian) + EN + PL switcher directly speaks to GDN's #2 inbound market (8 direct Norwegian cities) where craft beer prices are 2–3x higher than in Gdańsk."
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "balans-coffee-brunch",
+      "prospect": "Balans Coffee Speciality & Breakfast & Brunch",
+      "lane": "Specialty Coffee & All-Day Brunch Café",
+      "studied_competitors": [
+        {
+          "name": "Gdańsk Specialty Coffee Scene (Specialty Atlas benchmarks)",
+          "url": "https://specialtyatlas.com/blog/specialty-coffee-in-gdansk/",
+          "strength": "Editorial storytelling around roast origin, brew methods (V60/Aeropress/batch brew), and neighbourhood walkability."
+        },
+        {
+          "name": "Modern Nordic-style Polish Brunch Cafés",
+          "url": "https://pikawacafe.pl/",
+          "strength": "Clean visual separation between coffee/matcha bar and breakfast/bagel kitchen, with dietary tags (V/VG/GF) scannable in seconds."
+        }
+      ],
+      "takeaways": [
+        "With 4.7★ (2,011 Google reviews) and 4.9★ on Tripadvisor (#11 of 896), Balans already has elite word-of-mouth — a 404 website leaks morning searchers straight to nearby cafés.",
+        "A serene Scandinavian-minimalist layout with instant coffee/matcha/bagel/brunch tabs and PL/EN/SV language support mirrors the aesthetic expectations of Swedish, Danish, German, and Warsaw weekend brunchers.",
+        "Clear dietary badges and 'walk-in / check wait' expectations reduce friction during peak Saturday/Sunday brunch hours on ul. Ogarna."
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "chinkalnia-gdansk",
+      "prospect": "Chinkalnia (Georgian)",
+      "lane": "Georgian Restaurant & Wine House",
+      "studied_competitors": [
+        {
+          "name": "Ketili Puri (Gdańsk)",
+          "url": "https://ketilipuri.pl/home-page/",
+          "strength": "Warm family-artisan positioning, clear hero spotlight on Adjarian khachapuri and freshly baked Georgian breads."
+        },
+        {
+          "name": "Rusiko (Warsaw)",
+          "url": "https://rusiko.pl/en/",
+          "strength": "Rich personal culinary storytelling, Georgian wine heritage focus, and an authentic English experience (not Polish text inside lang=en)."
+        }
+      ],
+      "takeaways": [
+        "Chinkalnia's current auto-generated localo.site page declares lang='en' while serving Polish text and zero menu — hurting both international SEO and diner confidence.",
+        "A dedicated 'How to Eat Khinkali' micro-guide and Georgian qvevri wine pairing card elevates the brand from a generic listing to a memorable destination.",
+        "Owning a standalone domain with clean Restaurant JSON-LD, bilingual PL/EN menu categories, and direct click-to-call (+48 573 189 707) captures both Warsaw/domestic S7 weekenders and UK/German tourists."
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "gvara-gdansk",
+      "prospect": "Gvara",
+      "lane": "Supper Club / Restaurant with Live Music",
+      "studied_competitors": [
+        {
+          "name": "Vertigo Jazz Club & Restaurant (Wrocław)",
+          "url": "https://vertigojazz.pl/en/",
+          "strength": "Calendar-first homepage showing weekly live-music nights alongside dining policies and direct phone/email booking."
+        },
+        {
+          "name": "Eliksir (Gdańsk)",
+          "url": "https://eliksir.pl/en/",
+          "strength": "Signature food-and-cocktail pairing positioning with clear differentiation for date nights and private group events."
+        }
+      ],
+      "takeaways": [
+        "Relying on a third-party Placejoys directory listing strips Gvara of its biggest differentiator: live music and atmospheric evening dining on ul. Chlebnicka.",
+        "A JSON-driven weekly live-music stage calendar paired with a dinner + cocktail showcase gives couples and city-breakers a concrete reason to book tonight.",
+        "Prominent click-to-call (+48 795 889 288), table-enquiry form, and verified 4.6★ (3,849 Google reviews) social proof convert high-spend evening guests."
+      ]
+    }
+  ]
+}

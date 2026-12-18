@@ -1,0 +1,85 @@
+{
+  "notice": "Example tap list — owner to confirm current kegs & prices",
+  "taps": [
+    {
+      "tap": 1,
+      "brewery": "Example Polish Craft",
+      "beer": "Baltic Fog Hazy IPA",
+      "style": "IPA",
+      "abv": "6.4%",
+      "ibu": "48",
+      "notes": "Citra, Mosaic, juicy citrus & pine",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 2,
+      "brewery": "Example Polish Craft",
+      "beer": "Gdańsk Gold Czech Pils",
+      "style": "Lager",
+      "abv": "4.9%",
+      "ibu": "32",
+      "notes": "Crisp Saaz hops, clean bready finish",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 3,
+      "brewery": "Example Pomeranian Brewery",
+      "beer": "Amber Cellar Baltic Porter",
+      "style": "Dark",
+      "abv": "8.8%",
+      "ibu": "40",
+      "notes": "Dark chocolate, plum, roasted malt",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 4,
+      "brewery": "Example Polish Craft",
+      "beer": "Sour Berry Gose",
+      "style": "Sour",
+      "abv": "4.5%",
+      "ibu": "12",
+      "notes": "Blackcurrant, sea salt, bright tartness",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 5,
+      "brewery": "Example Guest Tap",
+      "beer": "West Coast Pine IPA",
+      "style": "IPA",
+      "abv": "6.8%",
+      "ibu": "65",
+      "notes": "Resinous grapefruit, dry bitter snap",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 6,
+      "brewery": "Example Polish Craft",
+      "beer": "Oatmeal Coffee Stout",
+      "style": "Dark",
+      "abv": "5.8%",
+      "ibu": "35",
+      "notes": "Silky espresso roast, velvety body",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 7,
+      "brewery": "Example Polish Craft",
+      "beer": "Hefeweizen Classic",
+      "style": "Wheat",
+      "abv": "5.2%",
+      "ibu": "15",
+      "notes": "Banana, clove, refreshing wheat haze",
+      "pour": "0.3L / 0.5L • TBC"
+    },
+    {
+      "tap": 8,
+      "brewery": "Example Alcohol-Free",
+      "beer": "Zero Hop APA (0.5%)",
+      "style": "Non-Alc",
+      "abv": "0.5%",
+      "ibu": "28",
+      "notes": "Dry-hopped citrus aroma, full flavour",
+      "pour": "0.3L / 0.5L • TBC"
+    }
+  ]
+}

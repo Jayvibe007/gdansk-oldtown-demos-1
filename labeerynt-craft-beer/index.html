@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labeerynt Craft Beer Pub — Gdańsk, ul. Szeroka 97 | Cellar Taproom</title>
+  <meta name="description" content="Labeerynt Craft Beer Pub on ul. Szeroka 97 in Gdańsk Old Town. Rated 4.6★ across 2,532 Google reviews. Rotating Polish & international craft beer taps in a historic cellar." />
+  <meta property="og:title" content="Labeerynt Craft Beer Pub — Gdańsk Old Town (ul. Szeroka 97)" />
+  <meta property="og:description" content="Cellar craft beer pub on ul. Szeroka 97. Verified 4.6★ (2,532 Google reviews). Concept demo with filterable tap board in PL, EN & NO." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarOrPub",
+    "name": "Labeerynt Craft Beer Pub",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Szeroka 97",
+      "addressLocality": "Gdańsk",
+      "addressCountry": "PL"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "2532"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #111214;
+      --surface: #1A1C20;
+      --surface-2: #22252B;
+      --amber: #E8A33A;
+      --amber-soft: rgba(232,163,58,0.14);
+      --copper: #C86D2D;
+      --text: #F2EFE9;
+      --muted: #A3A6AE;
+      --border: #2C3038;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+      background-image: linear-gradient(rgba(232,163,58,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(232,163,58,0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+      padding-bottom: 72px;
+    }
+    .demo-ribbon {
+      background: #08090A;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .demo-ribbon button {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 4px;
+      padding: 2px 8px;
+      cursor: pointer;
+    }
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(17,18,20,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1120px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+    .brand-name { font-weight: 700; font-size: 19px; letter-spacing: 0.04em; text-transform: uppercase; }
+    .brand-sub { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--amber); display: block; }
+    .nav-links { display: none; gap: 22px; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--amber); }
+    .lang-switch { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    .lang-switch button {
+      border: 0; background: var(--surface); color: var(--muted);
+      font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700;
+      padding: 6px 10px; cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--amber); color: #111214; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+    .hero { padding: 42px 0 36px; border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; gap: 24px; align-items: center; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px; color: var(--amber);
+      text-transform: uppercase; letter-spacing: 0.14em;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--amber); display: inline-block; }
+    h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.03; margin: 12px 0 14px; letter-spacing: -0.03em; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 56ch; margin: 0 0 24px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 18px; border-radius: 6px; font-weight: 700; font-size: 14px;
+      text-decoration: none; border: 1px solid var(--border);
+    }
+    .btn-amber { background: var(--amber); color: #111214; border-color: var(--amber); }
+    .btn-ghost { background: var(--surface); color: var(--text); }
+    .cellar-card {
+      background: linear-gradient(145deg, var(--surface), #15171A);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+    .kpi { background: var(--surface-2); padding: 12px; border-radius: 8px; }
+    .kpi strong { display: block; font-size: 24px; color: var(--amber); font-family: 'JetBrains Mono', monospace; }
+    .kpi span { font-size: 12px; color: var(--muted); }
+    .meta-line { font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; padding: 7px 0; border-top: 1px solid var(--border); gap: 10px; }
+    .meta-line b { color: var(--text); text-align: right; }
+    section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: clamp(26px, 4vw, 36px); margin: 6px 0 12px; letter-spacing: -0.02em; }
+    .notice-pill {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid rgba(232,163,58,0.35);
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-bottom: 18px;
+    }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .f-btn {
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      padding: 7px 13px; border-radius: 999px; font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+    .f-btn.active { background: var(--amber); color: #111214; border-color: var(--amber); }
+    .tap-grid { display: grid; gap: 12px; }
+    .tap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 44px 1fr auto;
+      gap: 14px;
+      align-items: center;
+    }
+    .tap-num {
+      width: 44px; height: 44px; border-radius: 8px;
+      background: var(--surface-2); border: 1px solid var(--amber);
+      color: var(--amber); font-family: 'JetBrains Mono', monospace;
+      font-weight: 700; font-size: 16px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .tap-beer { font-weight: 700; font-size: 16px; margin: 0 0 2px; }
+    .tap-sub { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+    .tap-specs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .spec {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px; padding: 2px 7px; border-radius: 4px;
+      background: var(--surface-2); color: var(--text);
+    }
+    .tap-pour { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--amber); text-align: right; }
+    .flight-grid { display: grid; gap: 16px; }
+    .flight-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px;
+    }
+    footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: #0B0C0E; border-top: 1px solid var(--border);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar a { text-align: center; text-decoration: none; font-weight: 700; font-size: 13px; padding: 10px; border-radius: 6px; }
+    @media (min-width: 780px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
+      .tap-grid { grid-template-columns: 1fr 1fr; }
+      .flight-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-bar { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230B0F17%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%2338BDF8%22>G</text></svg>" />
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span data-i18n="ribbon">Concept Demo prepared for Labeerynt Craft Beer Pub — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').style.display='none'">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="6" fill="#1A1C20" stroke="#E8A33A" stroke-width="2"/>
+          <path d="M9 10h18v16H9zM14 10v11h8v-6h-4" fill="none" stroke="#E8A33A" stroke-width="2" stroke-linecap="square"/>
+        </svg>
+        <div>
+          <span class="brand-name">Labeerynt</span>
+          <span class="brand-sub">CRAFT BEER PUB • SZEROKA 97</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#taps" data-i18n="navTaps">Tap Board</a>
+        <a href="#flights" data-i18n="navFlights">Tasting Flights</a>
+        <a href="#visit" data-i18n="navVisit">Cellar &amp; Map</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="active" data-lang="en">EN</button>
+        <button type="button" data-lang="pl">PL</button>
+        <button type="button" data-lang="no">NO</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> <span data-i18n="badge">Old Town Cellar Taproom • Gdańsk</span></span>
+          <h1 data-i18n="heroTitle">Polish craft beer poured fresh in a historic Szeroka cellar.</h1>
+          <p class="lead" data-i18n="heroLead">Rotating Polish &amp; European craft taps, deep bottle selection, and laid-back bar energy just steps from Gdańsk’s Old Town lanes.</p>
+          <div class="btn-row">
+            <a class="btn btn-amber" href="#taps" data-i18n="ctaTaps">Explore Example Tap Board</a>
+            <a class="btn btn-ghost" href="https://maps.google.com/?q=Labeerynt+Craft+Beer+Pub+ul.+Szeroka+97+Gdansk" target="_blank" rel="noopener" data-i18n="ctaMap">Walk to ul. Szeroka 97</a>
+          </div>
+        </div>
+
+        <aside class="cellar-card">
+          <div class="kpi-grid">
+            <div class="kpi"><strong>4.6 ★</strong><span data-i18n="gReviews">2,532 Google reviews</span></div>
+            <div class="kpi"><strong>4.5 / 5</strong><span data-i18n="taReviews">247 Tripadvisor reviews</span></div>
+          </div>
+          <div class="meta-line"><span data-i18n="lblAddr">Address</span><b>ul. Szeroka 97, Gdańsk</b></div>
+          <div class="meta-line"><span data-i18n="lblTaps">Cellar Setup</span><b data-i18n="cellarTaps">12 rotating taps (public listing)</b></div>
+          <div class="meta-line"><span data-i18n="lblHours">Hours</span><b data-i18n="hoursTbc">Owner to confirm hours</b></div>
+          <div class="meta-line"><span data-i18n="lblPhone">Phone / Booking</span><b data-i18n="phoneTbc">Owner to confirm contact</b></div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="taps">
+      <div class="container">
+        <div class="eyebrow" data-i18n="tapEye">JSON-Driven Live Board Concept</div>
+        <h2 data-i18n="tapTitle">Example Tap List</h2>
+        <div class="notice-pill" data-i18n="tapNotice">Example tap list — owner to confirm live kegs, breweries &amp; pour prices.</div>
+        <div class="filter-row" id="tapFilters"></div>
+        <div class="tap-grid" id="tapGrid"></div>
+      </div>
+    </section>
+
+    <section id="flights">
+      <div class="container">
+        <div class="eyebrow" data-i18n="flightEye">For Craft Explorers &amp; Weekend Visitors</div>
+        <h2 data-i18n="flightTitle">Build a Polish Craft Tasting Flight</h2>
+        <div class="flight-grid">
+          <div class="flight-box">
+            <h3 style="margin:0 0 8px;color:var(--amber)" data-i18n="f1t">4 × Sample Pours Guide</h3>
+            <p style="margin:0;color:var(--muted);font-size:14.5px" data-i18n="f1d">New to Polish craft beer? Ask the bartender to pour a progression from crisp Czech-style Pilsner through Hazy IPA to Poland’s signature Baltic Porter. Flight availability &amp; pricing: owner to confirm.</p>
+          </div>
+          <div class="flight-box">
+            <h3 style="margin:0 0 8px;color:var(--amber)" data-i18n="f2t">Bottles, Cider &amp; House Spirits</h3>
+            <p style="margin:0;color:var(--muted);font-size:14.5px" data-i18n="f2d">Alongside rotating drafts, Labeerynt is known on local Tricity guides for its bottled craft selection, ciders, wines, and bar spirits — ideal for mixed groups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="eyebrow" data-i18n="visitEye">Find the Cellar</div>
+        <h2 data-i18n="visitTitle">ul. Szeroka 97, Gdańsk Old Town</h2>
+        <p style="color:var(--muted);max-width:60ch;margin:0 0 18px" data-i18n="visitDesc">Located on lively ul. Szeroka in the heart of Gdańsk Main Town — an easy walk from the Crane (Żuraw), Motława riverfront, and Old Town hotels.</p>
+        <a class="btn btn-amber" href="https://maps.google.com/?q=Labeerynt+Craft+Beer+Pub+ul.+Szeroka+97+Gdansk" target="_blank" rel="noopener" data-i18n="openMaps">Open Google Maps Directions</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Labeerynt Craft Beer Pub</strong> • ul. Szeroka 97, Gdańsk • Concept demo built with verified public ratings &amp; sample tap-board placeholders.
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="#taps" style="background:var(--amber);color:#111214" data-i18n="mobTaps">Example Taps</a>
+    <a href="https://maps.google.com/?q=Labeerynt+Craft+Beer+Pub+ul.+Szeroka+97+Gdansk" target="_blank" rel="noopener" style="background:var(--surface-2);color:var(--text)" data-i18n="mobMap">Directions</a>
+  </div>
+
+  <script>
+    const FALLBACK_TAPS = [{"tap":1,"brewery":"Example Polish Craft","beer":"Baltic Fog Hazy IPA","style":"IPA","abv":"6.4%","ibu":"48","notes":"Citra, Mosaic, juicy citrus & pine","pour":"0.3L / 0.5L • TBC"},{"tap":2,"brewery":"Example Polish Craft","beer":"Gdańsk Gold Czech Pils","style":"Lager","abv":"4.9%","ibu":"32","notes":"Crisp Saaz hops, clean bready finish","pour":"0.3L / 0.5L • TBC"},{"tap":3,"brewery":"Example Pomeranian Brewery","beer":"Amber Cellar Baltic Porter","style":"Dark","abv":"8.8%","ibu":"40","notes":"Dark chocolate, plum, roasted malt","pour":"0.3L / 0.5L • TBC"},{"tap":4,"brewery":"Example Polish Craft","beer":"Sour Berry Gose","style":"Sour","abv":"4.5%","ibu":"12","notes":"Blackcurrant, sea salt, bright tartness","pour":"0.3L / 0.5L • TBC"},{"tap":5,"brewery":"Example Guest Tap","beer":"West Coast Pine IPA","style":"IPA","abv":"6.8%","ibu":"65","notes":"Resinous grapefruit, dry bitter snap","pour":"0.3L / 0.5L • TBC"},{"tap":6,"brewery":"Example Polish Craft","beer":"Oatmeal Coffee Stout","style":"Dark","abv":"5.8%","ibu":"35","notes":"Silky espresso roast, velvety body","pour":"0.3L / 0.5L • TBC"},{"tap":7,"brewery":"Example Polish Craft","beer":"Hefeweizen Classic","style":"Wheat","abv":"5.2%","ibu":"15","notes":"Banana, clove, refreshing wheat haze","pour":"0.3L / 0.5L • TBC"},{"tap":8,"brewery":"Example Alcohol-Free","beer":"Zero Hop APA (0.5%)","style":"Non-Alc","abv":"0.5%","ibu":"28","notes":"Dry-hopped citrus aroma, full flavour","pour":"0.3L / 0.5L • TBC"}];
+    const I18N = {
+      en: {
+        ribbon: "Concept Demo prepared for Labeerynt Craft Beer Pub — built with verified public info & sample placeholders.",
+        navTaps: "Tap Board", navFlights: "Tasting Flights", navVisit: "Cellar & Map",
+        badge: "Old Town Cellar Taproom • Gdańsk",
+        heroTitle: "Polish craft beer poured fresh in a historic Szeroka cellar.",
+        heroLead: "Rotating Polish & European craft taps, deep bottle selection, and laid-back bar energy just steps from Gdańsk’s Old Town lanes.",
+        ctaTaps: "Explore Example Tap Board", ctaMap: "Walk to ul. Szeroka 97",
+        gReviews: "2,532 Google reviews", taReviews: "247 Tripadvisor reviews",
+        lblAddr: "Address", lblTaps: "Cellar Setup", cellarTaps: "12 rotating taps (public listing)",
+        lblHours: "Hours", hoursTbc: "Owner to confirm hours", lblPhone: "Phone / Booking", phoneTbc: "Owner to confirm contact",
+        tapEye: "JSON-Driven Live Board Concept", tapTitle: "Example Tap List",
+        tapNotice: "Example tap list — owner to confirm live kegs, breweries & pour prices.",
+        flightEye: "For Craft Explorers & Weekend Visitors", flightTitle: "Build a Polish Craft Tasting Flight",
+        f1t: "4 × Sample Pours Guide", f1d: "New to Polish craft beer? Ask the bartender to pour a progression from crisp Pilsner through Hazy IPA to Poland’s signature Baltic Porter. Flight availability & pricing: owner to confirm.",
+        f2t: "Bottles, Cider & House Spirits", f2d: "Alongside rotating drafts, Labeerynt is known on local Tricity guides for its bottled craft selection, ciders, wines, and bar spirits — ideal for mixed groups.",
+        visitEye: "Find the Cellar", visitTitle: "ul. Szeroka 97, Gdańsk Old Town",
+        visitDesc: "Located on lively ul. Szeroka in the heart of Gdańsk Main Town — an easy walk from the Crane (Żuraw), Motława riverfront, and Old Town hotels.",
+        openMaps: "Open Google Maps Directions", mobTaps: "Example Taps", mobMap: "Directions"
+      },
+      pl: {
+        ribbon: "Wersja koncepcyjna dla Labeerynt Craft Beer Pub — zweryfikowane dane publiczne i przykładowa lista kranów.",
+        navTaps: "Krany", navFlights: "Deska degustacyjna", navVisit: "Lokalizacja",
+        badge: "Piwniczny Multitap • Gdańsk Śródmieście",
+        heroTitle: "Polski kraft lany świeżo w klimatycznej piwnicy przy Szerokiej.",
+        heroLead: "Rotujące krany z polskich i europejskich browarów rzemieślniczych, szeroki wybór butelek i luźna atmosfera w sercu Głównego Miasta.",
+        ctaTaps: "Zobacz przykładową tablicę kranów", ctaMap: "Dojazd na ul. Szeroką 97",
+        gReviews: "2 532 opinie w Google", taReviews: "247 opinii na Tripadvisor",
+        lblAddr: "Adres", lblTaps: "Krany", cellarTaps: "12 rotujących kranów (wg katalogów)",
+        lblHours: "Godziny", hoursTbc: "Do potwierdzenia przez właściciela", lblPhone: "Kontakt", phoneTbc: "Do potwierdzenia przez właściciela",
+        tapEye: "Koncepcja tablicy kranów z pliku JSON", tapTitle: "Przykładowa Lista Kranów",
+        tapNotice: "Przykładowa lista kranów — właściciel potwierdza aktualne beczki i ceny.",
+        flightEye: "Dla fanów kraftu i gości weekendowych", flightTitle: "Odkryj polski kraft krok po kroku",
+        f1t: "Przewodnik po stylach", f1d: "Od rześkiego pilsa przez soczyste Hazy IPA aż po kultowy polski Porter Bałtycki — zapytaj barmana o polecenie z aktualnej tablicy. Dostępność desek: do potwierdzenia.",
+        f2t: "Butelki, cydry i koktajle", f2d: "Oprócz piw lanych Labeerynt słynie z bogatej lodówki z kraftem, cydrów, win i mocniejszych trunków — świetny wybór dla większych grup.",
+        visitEye: "Znajdź wejście do piwnicy", visitTitle: "ul. Szeroka 97, Główne Miasto",
+        visitDesc: "Przy tętniącej życiem ul. Szerokiej — kilka minut spacerem od Żurawia, nabrzeża Motławy i hoteli na Starym Mieście.",
+        openMaps: "Otwórz w Google Maps", mobTaps: "Krany", mobMap: "Nawiguj"
+      },
+      no: {
+        ribbon: "Konseptdemo for Labeerynt Craft Beer Pub — verifisert offentlig info og eksempeltappeliste.",
+        navTaps: "På tapp", navFlights: "Smaksbrett", navVisit: "Kart og adresse",
+        badge: "Håndverksøl i kjelleren • Gdańsk Gamlebyen",
+        heroTitle: "Polsk håndverksøl rett fra tapp i en historisk kjeller på Szeroka.",
+        heroLead: "Roterende kraner med polsk og europeisk craft beer, stort flaskeutvalg og avslappet pubstemning midt i Gdańsk sentrum.",
+        ctaTaps: "Se eksempeltappeliste", ctaMap: "Gå til ul. Szeroka 97",
+        gReviews: "2 532 Google-anmeldelser", taReviews: "247 Tripadvisor-anmeldelser",
+        lblAddr: "Adresse", lblTaps: "Tappekraner", cellarTaps: "12 roterende kraner (offentlig oppføring)",
+        lblHours: "Åpningstider", hoursTbc: "Bekreftes av eier", lblPhone: "Kontakt", phoneTbc: "Bekreftes av eier",
+        tapEye: "Live JSON-tappeliste (konsept)", tapTitle: "Eksempel på tappeliste",
+        tapNotice: "Eksempelliste — eier bekrefter dagens fatøl og priser i PLN.",
+        flightEye: "For ølentusiaster fra Norge og Europa", flightTitle: "Smak deg gjennom polsk craft beer",
+        f1t: "Fra Pils til Baltic Porter", f1d: "Spør bartenderen om en smaksreise fra frisk pils og Hazy IPA til Polens berømte Baltic Porter. Priser og smaksbrett bekreftes av eier.",
+        f2t: "Flasker, sider og drinker", f2d: "I tillegg til fatøl har Labeerynt et bredt utvalg av flaskeøl, sider, vin og brennevin — perfekt for vennegjengen.",
+        visitEye: "Finn kjellerpuben", visitTitle: "ul. Szeroka 97, Gdańsk",
+        visitDesc: "Midt i livlige ul. Szeroka — kun få minutters gange fra Kranen (Żuraw) og elvepromenaden langs Motława.",
+        openMaps: "Åpne i Google Maps", mobTaps: "På tapp", mobMap: "Veibeskrivelse"
+      }
+    };
+
+    let taps = FALLBACK_TAPS;
+    let activeStyle = 'All';
+
+    function renderTaps() {
+      const styles = ['All', ...new Set(taps.map(t => t.style))];
+      document.getElementById('tapFilters').innerHTML = styles.map(s =>
+        `<button type="button" class="f-btn ${s === activeStyle ? 'active' : ''}" onclick="setStyle('${s}')">${s}</button>`
+      ).join('');
+      const list = activeStyle === 'All' ? taps : taps.filter(t => t.style === activeStyle);
+      document.getElementById('tapGrid').innerHTML = list.map(t => `
+        <article class="tap-card">
+          <div class="tap-num">#${t.tap}</div>
+          <div>
+            <h3 class="tap-beer">${t.beer}</h3>
+            <p class="tap-sub">${t.brewery} — ${t.notes}</p>
+            <div class="tap-specs">
+              <span class="spec">${t.style}</span>
+              <span class="spec">ABV ${t.abv}</span>
+              <span class="spec">IBU ${t.ibu}</span>
+            </div>
+          </div>
+          <div class="tap-pour">${t.pour}</div>
+        </article>
+      `).join('');
+    }
+
+    window.setStyle = (s) => { activeStyle = s; renderTaps(); };
+
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n];
+      });
+    }
+
+    document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    fetch('./taps.json').then(r => r.ok ? r.json() : null).then(d => { if (d && d.taps) taps = d.taps; renderTaps(); }).catch(() => renderTaps());
+    setLang('en');
+  </script>
+</body>
+</html>

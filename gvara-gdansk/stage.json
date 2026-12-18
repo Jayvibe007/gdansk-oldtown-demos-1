@@ -1,0 +1,33 @@
+{
+  "notice": "Sample weekly stage calendar — owner to confirm artists, times & table booking rules",
+  "nights": [
+    {
+      "day": "Thu",
+      "genre": "Acoustic",
+      "title": "Candlelit Acoustic Duo",
+      "time": "20:00 (Example)",
+      "note": "Warm vocal & guitar sets over dinner — owner to confirm artist & schedule"
+    },
+    {
+      "day": "Fri",
+      "genre": "Jazz & Soul",
+      "title": "Tricity Late-Night Jazz Trio",
+      "time": "20:30 (Example)",
+      "note": "Live saxophone, upright bass & keys — owner to confirm weekly lineup"
+    },
+    {
+      "day": "Sat",
+      "genre": "Jazz & Soul",
+      "title": "Saturday Supper-Club Quartet",
+      "time": "20:30 (Example)",
+      "note": "Soul, bossa nova & timeless standards — owner to confirm booking policy"
+    },
+    {
+      "day": "Sun",
+      "genre": "Piano",
+      "title": "Sunday Evening Piano Lounge",
+      "time": "19:00 (Example)",
+      "note": "Relaxed evening dining soundtrack — owner to confirm dates"
+    }
+  ]
+}

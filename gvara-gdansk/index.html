@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gvara — Restaurant &amp; Live Music in Gdańsk, ul. Chlebnicka 48/51</title>
+  <meta name="description" content="Restauracja Gvara on ul. Chlebnicka 48/51 in Gdańsk Old Town. Rated 4.6★ across 3,849 Google reviews. Modern Polish dining, cocktails & live music nights." />
+  <meta property="og:title" content="Gvara — Restaurant & Live Music Gdańsk (ul. Chlebnicka 48/51)" />
+  <meta property="og:description" content="Atmospheric dining & live music on historic ul. Chlebnicka. Verified 4.6★ (3,849 Google reviews). Concept demo with JSON stage calendar." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Restauracja Gvara",
+    "servesCuisine": "Polish, European",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Chlebnicka 48/51",
+      "addressLocality": "Gdańsk",
+      "postalCode": "80-830",
+      "addressCountry": "PL"
+    },
+    "telephone": "+48 795 889 288",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "3849"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0B1320;
+      --navy-2: #121E32;
+      --navy-3: #192942;
+      --brass: #D6B06A;
+      --brass-soft: rgba(214,176,106,0.14);
+      --ivory: #F5F1E8;
+      --muted: #A9B5C7;
+      --line: rgba(214,176,106,0.24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--navy);
+      color: var(--ivory);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image: radial-gradient(circle at 80% 0%, rgba(214,176,106,0.11), transparent 45%);
+      padding-bottom: 72px;
+    }
+    .demo-ribbon {
+      background: #060A12; border-bottom: 1px solid var(--line);
+      color: var(--muted); font-size: 12px; padding: 8px 16px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .demo-ribbon button {
+      background: transparent; border: 1px solid var(--line); color: var(--ivory);
+      border-radius: 4px; padding: 2px 8px; cursor: pointer;
+    }
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(11,19,32,0.92); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: 1100px; margin: 0 auto; padding: 13px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ivory); }
+    .brand-word { font-family: 'Cinzel', Georgia, serif; font-size: 22px; font-weight: 700; letter-spacing: 0.14em; color: var(--brass); }
+    .brand-sub { font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); display: block; }
+    .nav-links { display: none; gap: 22px; font-size: 13.5px; font-weight: 600; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--brass); }
+    .lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+    .lang-switch button {
+      border: 0; background: transparent; color: var(--muted); padding: 5px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--brass); color: var(--navy); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
+    .hero { padding: 48px 0 42px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; gap: 28px; align-items: center; }
+    .eyebrow {
+      font-size: 11.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brass);
+    }
+    h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(32px, 5.5vw, 52px); line-height: 1.08; margin: 12px 0 16px;
+    }
+    .lead { color: var(--muted); font-size: 16.5px; max-width: 54ch; margin: 0 0 24px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 20px; border-radius: 5px; font-weight: 700; font-size: 14px;
+      text-decoration: none; border: 1px solid var(--brass); cursor: pointer;
+    }
+    .btn-brass { background: var(--brass); color: var(--navy); }
+    .btn-ghost { background: transparent; color: var(--ivory); }
+    .club-card {
+      background: linear-gradient(160deg, var(--navy-2), #0E1828);
+      border: 1px solid var(--line); border-radius: 12px; padding: 24px;
+    }
+    .club-score { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .club-score strong { font-family: 'Cinzel', Georgia, serif; font-size: 34px; color: var(--brass); }
+    .club-row { display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .club-row span { color: var(--muted); }
+    .club-row b { text-align: right; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-family: 'Cinzel', Georgia, serif; font-size: clamp(24px, 4vw, 36px); margin: 6px 0 12px; }
+    .sample-tag {
+      display: inline-block; background: var(--brass-soft); border: 1px solid var(--line);
+      color: var(--brass); padding: 8px 13px; border-radius: 6px; font-size: 12.5px; font-weight: 600; margin-bottom: 20px;
+    }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .f-btn {
+      background: var(--navy-2); border: 1px solid var(--line); color: var(--muted);
+      padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .f-btn.active { background: var(--brass); color: var(--navy); border-color: var(--brass); }
+    .stage-grid { display: grid; gap: 14px; }
+    .night-card {
+      background: var(--navy-2); border: 1px solid var(--line); border-radius: 10px; padding: 18px;
+      display: grid; grid-template-columns: 62px 1fr; gap: 14px; align-items: start;
+    }
+    .day-badge {
+      background: var(--navy-3); border: 1px solid var(--brass); border-radius: 8px;
+      padding: 10px 6px; text-align: center;
+      font-family: 'Cinzel', Georgia, serif; font-weight: 700; color: var(--brass); font-size: 15px;
+    }
+    .pairing-grid { display: grid; gap: 14px; }
+    .pair-card { background: var(--navy-2); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+    .pair-card h3 { margin: 0 0 6px; color: var(--brass); font-size: 16.5px; }
+    .pair-card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .enquiry-box {
+      background: var(--navy-2); border: 1px solid var(--line); border-radius: 12px; padding: 24px;
+      display: grid; gap: 14px;
+    }
+    .form-grid { display: grid; gap: 12px; }
+    input, select {
+      width: 100%; padding: 11px 13px; border-radius: 6px;
+      background: var(--navy); border: 1px solid var(--line); color: var(--ivory); font-family: inherit; font-size: 14px;
+    }
+    footer { padding: 30px 0 40px; font-size: 13px; color: var(--muted); }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: #070C15; border-top: 1px solid var(--line);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar a { text-align: center; text-decoration: none; font-weight: 700; font-size: 13px; padding: 10px; border-radius: 5px; }
+    @media (min-width: 780px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
+      .stage-grid { grid-template-columns: 1fr 1fr; }
+      .pairing-grid { grid-template-columns: repeat(3, 1fr); }
+      .form-grid { grid-template-columns: 1fr 1fr 1fr; }
+      .mobile-bar { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230B0F17%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%2338BDF8%22>G</text></svg>" />
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span data-i18n="ribbon">Concept Demo prepared for Gvara (Gdańsk) — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').style.display='none'">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <rect x="2" y="2" width="30" height="30" rx="15" fill="none" stroke="#D6B06A" stroke-width="1.6"/>
+          <path d="M12 22V12l10-2v10" fill="none" stroke="#D6B06A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10.5" cy="22.5" r="2" fill="#D6B06A"/>
+          <circle cx="20.5" cy="20.5" r="2" fill="#D6B06A"/>
+        </svg>
+        <div>
+          <span class="brand-word">GVARA</span>
+          <span class="brand-sub">Dining &amp; Live Music • Chlebnicka</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#stage" data-i18n="navStage">Live Stage</a>
+        <a href="#pairings" data-i18n="navMenu">Dinner &amp; Cocktails</a>
+        <a href="#reserve" data-i18n="navBook">Table Enquiry</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="active" data-lang="en">EN</button>
+        <button type="button" data-lang="pl">PL</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="badge">ul. Chlebnicka 48/51 • Gdańsk Supper Club</div>
+          <h1 data-i18n="heroTitle">Candlelit Polish dining with live music in Gdańsk Old Town.</h1>
+          <p class="lead" data-i18n="heroLead">Seasonal modern Polish cuisine, signature evening cocktails, and live acoustic &amp; jazz nights just steps from St. Mary’s Street.</p>
+          <div class="btn-row">
+            <a class="btn btn-brass" href="tel:+48795889288" data-i18n="ctaCall">Call +48 795 889 288</a>
+            <a class="btn btn-ghost" href="#stage" data-i18n="ctaStage">See Sample Live Calendar</a>
+          </div>
+        </div>
+
+        <aside class="club-card">
+          <div class="club-score">
+            <div>
+              <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)" data-i18n="verLbl">Verified Rating</div>
+              <strong>4.6 ★</strong>
+            </div>
+            <div style="text-align:right;font-size:13px;color:var(--muted)">
+              <span style="color:var(--ivory);font-weight:700">3,849</span> Google reviews<br/>
+              Tripadvisor 4.5/5 (620)
+            </div>
+          </div>
+          <div class="club-row"><span data-i18n="lblAddr">Address</span><b>ul. Chlebnicka 48/51, 80-830 Gdańsk</b></div>
+          <div class="club-row"><span data-i18n="lblPhone">Reservations</span><b><a href="tel:+48795889288" style="color:var(--brass);text-decoration:none">+48 795 889 288</a></b></div>
+          <div class="club-row"><span data-i18n="lblHours">Opening Hours</span><b data-i18n="hoursTbc">Owner to confirm hours</b></div>
+          <div class="club-row"><span data-i18n="lblStage">Live Music</span><b data-i18n="stageTbc">Owner to confirm nights &amp; times</b></div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="stage">
+      <div class="container">
+        <div class="eyebrow" data-i18n="stageEye">JSON-Driven Weekly Stage Concept</div>
+        <h2 data-i18n="stageTitle">Sample Live Music Calendar</h2>
+        <div class="sample-tag" data-i18n="stageNotice">Sample weekly calendar — owner to confirm artists, set times &amp; cover/booking rules.</div>
+        <div class="filter-row" id="stageFilters"></div>
+        <div class="stage-grid" id="stageGrid"></div>
+      </div>
+    </section>
+
+    <section id="pairings">
+      <div class="container">
+        <div class="eyebrow" data-i18n="pairEye">Evening Kitchen &amp; Bar</div>
+        <h2 data-i18n="pairTitle">Sample Dinner &amp; Cocktail Pairings</h2>
+        <div class="sample-tag" data-i18n="pairNotice">Sample pairing showcase — owner to confirm seasonal menu &amp; PLN prices.</div>
+        <div class="pairing-grid">
+          <article class="pair-card">
+            <h3 data-i18n="p1t">Duck Confit &amp; Spiced Plum</h3>
+            <p data-i18n="p1d">Modern Polish roast duck paired with a smoky cherry-bourbon Old Fashioned. Price: TBC.</p>
+          </article>
+          <article class="pair-card">
+            <h3 data-i18n="p2t">Baltic Cod &amp; Herb Butter</h3>
+            <p data-i18n="p2d">Pan-seared coastal fish with seasonal root purée paired with crisp dry Riesling or botanical gin fizz. Price: TBC.</p>
+          </article>
+          <article class="pair-card">
+            <h3 data-i18n="p3t">Wild Mushroom Pierogi &amp; Amber</h3>
+            <p data-i18n="p3d">Handmade forest-mushroom dumplings finished with thyme oil alongside Polish craft spirits or zero-proof infusions. Price: TBC.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve">
+      <div class="container">
+        <div class="eyebrow" data-i18n="resEye">Evening Tables &amp; Private Groups</div>
+        <h2 data-i18n="resTitle">Plan Your Evening at Gvara</h2>
+        <div class="enquiry-box">
+          <p style="margin:0;color:var(--muted);font-size:14.5px" data-i18n="resDesc">For live-music nights on ul. Chlebnicka, calling directly is the fastest way to secure a table near the stage. Below is a demo enquiry preview (connects to the restaurant’s booking email or widget once live).</p>
+          <div class="form-grid">
+            <input type="text" placeholder="Your name (demo preview)" aria-label="Name" />
+            <input type="date" aria-label="Date" />
+            <select aria-label="Guests"><option>2 guests</option><option>4 guests</option><option>6+ group</option></select>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-brass" href="tel:+48795889288" data-i18n="resCall">Call +48 795 889 288 to Book</a>
+            <a class="btn btn-ghost" href="https://maps.google.com/?q=Restauracja+Gvara+ul.+Chlebnicka+48/51+Gdansk" target="_blank" rel="noopener" data-i18n="openMaps">Google Maps Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Restauracja Gvara</strong> • ul. Chlebnicka 48/51, 80-830 Gdańsk • Concept demo built with verified public info &amp; sample placeholders.
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+48795889288" style="background:var(--brass);color:var(--navy)" data-i18n="mobCall">Call +48 795 889 288</a>
+    <a href="https://maps.google.com/?q=Restauracja+Gvara+ul.+Chlebnicka+48/51+Gdansk" target="_blank" rel="noopener" style="background:var(--navy-2);color:var(--ivory)" data-i18n="mobMap">Directions</a>
+  </div>
+
+  <script>
+    const FALLBACK_STAGE = [{"day":"Thu","genre":"Acoustic","title":"Candlelit Acoustic Duo","time":"20:00 (Example)","note":"Warm vocal & guitar sets over dinner — owner to confirm artist & schedule"},{"day":"Fri","genre":"Jazz & Soul","title":"Tricity Late-Night Jazz Trio","time":"20:30 (Example)","note":"Live saxophone, upright bass & keys — owner to confirm weekly lineup"},{"day":"Sat","genre":"Jazz & Soul","title":"Saturday Supper-Club Quartet","time":"20:30 (Example)","note":"Soul, bossa nova & timeless standards — owner to confirm booking policy"},{"day":"Sun","genre":"Piano","title":"Sunday Evening Piano Lounge","time":"19:00 (Example)","note":"Relaxed evening dining soundtrack — owner to confirm dates"}];
+    const I18N = {
+      en: {
+        ribbon: "Concept Demo prepared for Gvara (Gdańsk) — built with verified public info & sample placeholders.",
+        navStage: "Live Stage", navMenu: "Dinner & Cocktails", navBook: "Table Enquiry",
+        badge: "ul. Chlebnicka 48/51 • Gdańsk Supper Club",
+        heroTitle: "Candlelit Polish dining with live music in Gdańsk Old Town.",
+        heroLead: "Seasonal modern Polish cuisine, signature evening cocktails, and live acoustic & jazz nights just steps from St. Mary’s Street.",
+        ctaCall: "Call +48 795 889 288", ctaStage: "See Sample Live Calendar",
+        verLbl: "Verified Rating", lblAddr: "Address", lblPhone: "Reservations",
+        lblHours: "Opening Hours", hoursTbc: "Owner to confirm hours", lblStage: "Live Music", stageTbc: "Owner to confirm nights & times",
+        stageEye: "JSON-Driven Weekly Stage Concept", stageTitle: "Sample Live Music Calendar",
+        stageNotice: "Sample weekly calendar — owner to confirm artists, set times & cover/booking rules.",
+        pairEye: "Evening Kitchen & Bar", pairTitle: "Sample Dinner & Cocktail Pairings",
+        pairNotice: "Sample pairing showcase — owner to confirm seasonal menu & PLN prices.",
+        p1t: "Duck Confit & Spiced Plum", p1d: "Modern Polish roast duck paired with a smoky cherry-bourbon Old Fashioned. Price: TBC.",
+        p2t: "Baltic Cod & Herb Butter", p2d: "Pan-seared coastal fish with seasonal root purée paired with crisp dry Riesling or botanical gin fizz. Price: TBC.",
+        p3t: "Wild Mushroom Pierogi & Amber", p3d: "Handmade forest-mushroom dumplings finished with thyme oil alongside Polish craft spirits or zero-proof infusions. Price: TBC.",
+        resEye: "Evening Tables & Private Groups", resTitle: "Plan Your Evening at Gvara",
+        resDesc: "For live-music nights on ul. Chlebnicka, calling directly is the fastest way to secure a table near the stage. Below is a demo enquiry preview (connects to the restaurant’s booking email or widget once live).",
+        resCall: "Call +48 795 889 288 to Book", openMaps: "Google Maps Directions", mobCall: "Call Gvara", mobMap: "Directions"
+      },
+      pl: {
+        ribbon: "Wersja koncepcyjna dla Restauracji Gvara — zweryfikowane dane publiczne i przykładowy kalendarz koncertów.",
+        navStage: "Scena na żywo", navMenu: "Kolacja i Koktajle", navBook: "Rezerwacja",
+        badge: "ul. Chlebnicka 48/51 • Gdańsk Główne Miasto",
+        heroTitle: "Nowoczesna kuchnia polska i muzyka na żywo w sercu Gdańska.",
+        heroLead: "Sezonowe kolacje, autorskie koktajle i wieczory z muzyką na żywo przy historycznej ul. Chlebnickiej.",
+        ctaCall: "Zadzwoń +48 795 889 288", ctaStage: "Zobacz przykładowy kalendarz",
+        verLbl: "Zweryfikowana ocena", lblAddr: "Adres", lblPhone: "Rezerwacje",
+        lblHours: "Godziny otwarcia", hoursTbc: "Do potwierdzenia przez właściciela", lblStage: "Muzyka na żywo", stageTbc: "Dni i godziny do potwierdzenia",
+        stageEye: "Koncepcja kalendarza z pliku JSON", stageTitle: "Przykładowy Kalendarz Muzyki na Żywo",
+        stageNotice: "Przykładowy harmonogram — właściciel potwierdza artystów, godziny i zasady rezerwacji.",
+        pairEye: "Kuchnia wieczorna i bar", pairTitle: "Przykładowe Połączenia Kolacji i Koktajli",
+        pairNotice: "Przykładowe pozycje — właściciel potwierdza aktualne menu sezonowe i ceny w PLN.",
+        p1t: "Kaczka konfitowana i śliwka", p1d: "Klasyka w nowoczesnym wydaniu w parze z dymnym Old Fashioned na wiśni. Cena: do potw.",
+        p2t: "Dorsz bałtycki i masło ziołowe", p2d: "Smażony dorsz z purée z warzyw korzeniowych w duecie z wytrawnym Rieslingiem lub ginem. Cena: do potw.",
+        p3t: "Pierogi z grzybami leśnymi", p3d: "Ręcznie lepione pierogi z oliwą tymiankową oraz rzemieślniczymi nalewkami lub koktajlami 0%. Cena: do potw.",
+        resEye: "Stoliki wieczorne i grupy", resTitle: "Zaplanuj wieczór w Gvarze",
+        resDesc: "Na wieczory z muzyką na żywo najszybciej zarezerwujesz stolik telefonicznie. Poniżej podgląd formularza zapytań (do podpięcia pod system rezerwacji lokalu).",
+        resCall: "Zadzwoń +48 795 889 288", openMaps: "Nawiguj w Google Maps", mobCall: "Zadzwoń", mobMap: "Nawiguj"
+      }
+    };
+
+    let nights = FALLBACK_STAGE, activeGenre = 'All';
+    function renderStage() {
+      const genres = ['All', ...new Set(nights.map(n => n.genre))];
+      document.getElementById('stageFilters').innerHTML = genres.map(g =>
+        `<button type="button" class="f-btn ${g === activeGenre ? 'active' : ''}" onclick="setGenre('${g}')">${g}</button>`
+      ).join('');
+      const list = activeGenre === 'All' ? nights : nights.filter(n => n.genre === activeGenre);
+      document.getElementById('stageGrid').innerHTML = list.map(n => `
+        <article class="night-card">
+          <div class="day-badge">${n.day}</div>
+          <div>
+            <div style="font-size:12px;color:var(--brass);font-weight:700;text-transform:uppercase;letter-spacing:.08em">${n.genre} • ${n.time}</div>
+            <h3 style="margin:4px 0 4px;font-size:17px">${n.title}</h3>
+            <p style="margin:0;font-size:13.5px;color:var(--muted)">${n.note}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+    window.setGenre = (g) => { activeGenre = g; renderStage(); };
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n]; });
+    }
+    document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    fetch('./stage.json').then(r => r.ok ? r.json() : null).then(d => { if (d && d.nights) nights = d.nights; renderStage(); }).catch(() => renderStage());
+    setLang('en');
+  </script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gdańsk Old Town Hospitality Demos — Batch 1 (Ranks 1–5)</title>
+  <meta name="description" content="Executive Pitch Showcase Hub for Batch 1 (Ranks 1–5) Gdańsk Old Town hospitality prospects: bespoke demo sites, verified website issues, lane competitor benchmarks, and inbound flight/road visitor fit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0F17;
+      --surface: #121826;
+      --surface-2: #1A2234;
+      --text: #F3F6FB;
+      --muted: #9AA6BD;
+      --accent: #38BDF8;
+      --emerald: #34D399;
+      --amber: #FBBF24;
+      --rose: #FB7185;
+      --border: #253047;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 40px 0 32px;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at 85% 0%, rgba(56,189,248,0.12), transparent 45%);
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--accent); background: rgba(56,189,248,0.12);
+      padding: 6px 12px; border-radius: 999px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.1; margin: 14px 0 12px; letter-spacing: -0.03em; }
+    .lead { color: var(--muted); max-width: 68ch; font-size: 16px; margin: 0 0 24px; }
+    .corridor-grid { display: grid; gap: 14px; }
+    .corridor-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+    }
+    .corridor-card h3 { margin: 0 0 6px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald); }
+    .corridor-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    section { padding: 38px 0; }
+    .prospect-grid { display: grid; gap: 20px; }
+    .p-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 22px; display: grid; gap: 16px;
+    }
+    .p-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 14px; }
+    .rank-pill {
+      display: inline-block; font-size: 12px; font-weight: 800; color: var(--bg); background: var(--accent);
+      padding: 3px 9px; border-radius: 6px; margin-right: 8px;
+    }
+    .p-title { font-size: 21px; font-weight: 800; margin: 0; }
+    .p-meta { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+    .rating-chip {
+      background: var(--surface-2); border: 1px solid var(--border); padding: 8px 12px;
+      border-radius: 8px; font-size: 13px; text-align: right;
+    }
+    .rating-chip strong { color: var(--amber); font-size: 15px; display: block; }
+    .cols { display: grid; gap: 14px; }
+    .box { background: var(--surface-2); border-radius: 10px; padding: 14px; font-size: 13.5px; }
+    .box h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .box.issue h4 { color: var(--rose); }
+    .box.comp h4 { color: var(--accent); }
+    .box.aud h4 { color: var(--emerald); }
+    .box ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    .box li { margin-bottom: 4px; }
+    .p-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #06101C; font-weight: 700; font-size: 14px;
+      padding: 10px 18px; border-radius: 8px; text-decoration: none;
+    }
+    .btn:hover { opacity: 0.92; }
+    .tag { font-size: 12px; color: var(--muted); background: var(--surface-2); padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border); }
+    footer { border-top: 1px solid var(--border); padding: 26px 0 40px; font-size: 13px; color: var(--muted); }
+    @media (min-width: 820px) {
+      .corridor-grid { grid-template-columns: 1fr 1fr; }
+      .cols { grid-template-columns: 1fr 1fr 1fr; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230B0F17%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%2338BDF8%22>G</text></svg>" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">Gdańsk Old Town Agency Pitch Hub • Batch 1 (Ranks 1–5)</span>
+      <h1>5 Bespoke Hospitality Demo Sites + Lane Competitor Study</h1>
+      <p class="lead">Built for the top 5 high-review, broken-web prospects on our Gdańsk Old Town list. Each demo has its own sector visual identity, honest placeholder labels, verified ratings/addresses, working language toggles, and SEO JSON-LD — ready to walk into a pitch with zero mistakes.</p>
+      <div class="corridor-grid">
+        <div class="corridor-card">
+          <h3>GDN Inbound Flights Audience</h3>
+          <p>Year-round direct flows led by <strong>London (#1)</strong>, <strong>Oslo (#2)</strong>, and <strong>Copenhagen (#3)</strong> — spanning 8 Norwegian cities, 4 Swedish, 3 Danish, 2 Finnish, 10+ UK/Irish cities, plus Frankfurt, Hamburg, Munich &amp; Amsterdam.</p>
+        </div>
+        <div class="corridor-card">
+          <h3>Domestic Road, Rail &amp; Baltic Ferry Corridors</h3>
+          <p>High-frequency weekenders from Warsaw via <strong>S7 expressway (~3.5h)</strong> and <strong>PKP Pendolino (~2h30)</strong>, central/southern Poland via <strong>A1 motorway</strong>, and Swedish ferry arrivals via Stena Line / Polferries.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="prospect-grid" id="prospectGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Prepared 18 Dec 2026 • Data sources: verified <code>prospects.csv</code> audit, public directory listings, live competitor benchmarks (<code>competitor-notes.json</code>), and GDN 2026/27 route &amp; corridor analysis.
+    </div>
+  </footer>
+
+  <script>
+    const PROSPECTS = [
+      {
+        rank: 1,
+        slug: "turystyczny-bar-mleczny",
+        name: "Turystyczny Bar Mleczny",
+        type: "Milk Bar / Iconic Polish Canteen",
+        address: "ul. Szeroka 8/10, 80-835 Gdańsk",
+        rating: "4.4 ★ (9,942 Google)",
+        subRating: "Tripadvisor 4.2/5 (432)",
+        issue: "HTTPS certificate name mismatch (browser security warning); plain HTTP empty reply; Polish-only; no prices on home.",
+        competitors: ["Gdański Bowke (PL/EN/DE header switcher)", "Pyra Bar (clear brand voice + instant menu jump)"],
+        takeaway: "Fast PL/EN/DE daily-tray board removes tourist counter hesitation and turns SSL bounces into walk-in diners.",
+        audience: "Polish S7/A1 families + UK, German & Nordic city-breakers hunting authentic Old Town milk bars.",
+        langs: "PL / EN / DE • Retro-modern Polish poster UI"
+      },
+      {
+        rank: 2,
+        slug: "labeerynt-craft-beer",
+        name: "Labeerynt Craft Beer Pub",
+        type: "Craft Beer Pub / Multitap Cellar",
+        address: "ul. Szeroka 97, Gdańsk",
+        rating: "4.6 ★ (2,532 Google)",
+        subRating: "Tripadvisor 4.5/5 (247)",
+        issue: "Listed domain labeerynt.pl serves an unrelated recipe blog / 403 error; pub relies solely on Facebook with no online tap list.",
+        competitors: ["Pułapka OnTap (live tap numbers, ABV/IBU, pour sizes)", "Brovarnia Gdańsk (historic cellar storytelling)"],
+        takeaway: "Owned JSON-driven filterable tap board matches Pułapka’s mobile utility while reclaiming the pub’s brand.",
+        audience: "Norwegian (#2 GDN market, 8 direct cities), Swedish, Danish & UK craft-beer weekenders + Tricity locals.",
+        langs: "EN / PL / NO • Industrial dark-amber taproom UI"
+      },
+      {
+        rank: 3,
+        slug: "balans-coffee-brunch",
+        name: "Balans Coffee Speciality & Breakfast & Brunch",
+        type: "Specialty Coffee & All-Day Brunch Café",
+        address: "ul. Ogarna 123, Gdańsk",
+        rating: "4.7 ★ (2,011 Google)",
+        subRating: "Tripadvisor 4.9/5 (395 • #11 of 896)",
+        issue: "Linked website balansgdansk.pl returns 404 Not Found; no menu, hours, or dietary info online.",
+        competitors: ["Specialty Atlas Gdańsk leaders (roast/brew storytelling)", "Nordic-style Polish brunch cafés (clean dietary tags)"],
+        takeaway: "Airy oat-and-espresso Scandinavian editorial layout with instant bagel/coffee/matcha tabs stops 404 leaks.",
+        audience: "Swedish, Danish, German & Warsaw weekend brunchers searching 'best brunch Gdańsk Old Town'.",
+        langs: "EN / PL / SV • Scandinavian oat & espresso UI"
+      },
+      {
+        rank: 4,
+        slug: "chinkalnia-gdansk",
+        name: "Chinkalnia (Georgian)",
+        type: "Georgian Restaurant & Wine House",
+        address: "ul. Tkacka 7/8, 80-836 Gdańsk",
+        rating: "4.5 ★ (6,334 Google)",
+        subRating: "Tripadvisor 4.1/5 (150)",
+        issue: "Auto-generated localo.site subdomain; declares lang=en while showing Polish text; no menu or prices.",
+        competitors: ["Ketili Puri Gdańsk (artisan Georgian bread positioning)", "Rusiko Warsaw (storytelling + true EN experience)"],
+        takeaway: "Owned Tbilisi-burgundy site with 'How to Eat Khinkali' guide, wine pairings & direct click-to-call.",
+        audience: "Warsaw/S7 domestic diners + UK, German & Nordic tourists discovering Georgian cuisine.",
+        langs: "EN / PL • Tbilisi wine-burgundy & gold UI"
+      },
+      {
+        rank: 5,
+        slug: "gvara-gdansk",
+        name: "Gvara",
+        type: "Restaurant with Live Music",
+        address: "ul. Chlebnicka 48/51, 80-830 Gdańsk",
+        rating: "4.6 ★ (3,849 Google)",
+        subRating: "Tripadvisor 4.5/5 (620)",
+        issue: "Represented online only by a third-party Placejoys directory listing with directory branding and generic copy.",
+        competitors: ["Vertigo Jazz Club Wrocław (calendar-first live music UX)", "Eliksir Gdańsk (dinner + cocktail pairing positioning)"],
+        takeaway: "JSON-driven weekly live-music stage calendar + cocktail pairings + direct phone booking converts evening spend.",
+        audience: "Date-night locals, Warsaw Pendolino couples, and UK/Nordic weekend city-breakers seeking evening dining + music.",
+        langs: "EN / PL • Candlelit velvet-navy & brass UI"
+      }
+    ];
+
+    document.getElementById('prospectGrid').innerHTML = PROSPECTS.map(p => `
+      <article class="p-card">
+        <div class="p-top">
+          <div>
+            <h2 class="p-title"><span class="rank-pill">#${p.rank}</span>${p.name}</h2>
+            <div class="p-meta">${p.type} • ${p.address}</div>
+          </div>
+          <div class="rating-chip">
+            <strong>${p.rating}</strong>
+            <span>${p.subRating}</span>
+          </div>
+        </div>
+        <div class="cols">
+          <div class="box issue">
+            <h4>Verified Website Gap</h4>
+            <p style="margin:0;color:var(--muted)">${p.issue}</p>
+          </div>
+          <div class="box comp">
+            <h4>Lane Competitor Study</h4>
+            <ul>
+              ${p.competitors.map(c => `<li>${c}</li>`).join('')}
+            </ul>
+            <p style="margin:8px 0 0;color:var(--text);font-size:13px"><strong>Pitch edge:</strong> ${p.takeaway}</p>
+          </div>
+          <div class="box aud">
+            <h4>GDN Flight + Road Audience Fit</h4>
+            <p style="margin:0;color:var(--muted)">${p.audience}</p>
+          </div>
+        </div>
+        <div class="p-actions">
+          <a class="btn" href="./${p.slug}/index.html">Open Live Concept Demo →</a>
+          <span class="tag">${p.langs}</span>
+        </div>
+      </article>
+    `).join('');
+  </script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chinkalnia — Georgian Restaurant in Gdańsk, ul. Tkacka 7/8</title>
+  <meta name="description" content="Chinkalnia Georgian Restaurant on ul. Tkacka 7/8 in Gdańsk Old Town. Rated 4.5★ across 6,334 Google reviews. Hand-pleated khinkali, Adjarian khachapuri & Georgian wines." />
+  <meta property="og:title" content="Chinkalnia — Georgian Restaurant Gdańsk (ul. Tkacka 7/8)" />
+  <meta property="og:description" content="Georgian hospitality in Gdańsk Old Town. Verified 4.5★ (6,334 Google reviews). Concept demo with bilingual PL/EN khinkali guide & wine pairings." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Chinkalnia Restauracja Gruzińska",
+    "servesCuisine": "Georgian",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Tkacka 7/8",
+      "addressLocality": "Gdańsk",
+      "postalCode": "80-836",
+      "addressCountry": "PL"
+    },
+    "telephone": "+48 573 189 707",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "6334"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --burgundy: #4A1525;
+      --burgundy-deep: #2D0B16;
+      --clay: #FBF5EE;
+      --clay-2: #F1E4D5;
+      --gold: #C6934B;
+      --ink: #24161A;
+      --muted: #664D54;
+      --rule: #E2D1BF;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Source Sans 3', system-ui, sans-serif;
+      background: var(--clay);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    .demo-ribbon {
+      background: var(--burgundy-deep);
+      color: #F4E7DA;
+      font-size: 12px;
+      padding: 8px 16px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .demo-ribbon button {
+      background: transparent; border: 1px solid rgba(244,231,218,0.35); color: #F4E7DA;
+      border-radius: 4px; padding: 2px 8px; cursor: pointer;
+    }
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(74,21,37,0.97);
+      border-bottom: 2px solid var(--gold);
+    }
+    .nav-wrap {
+      max-width: 1100px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFF8F0; }
+    .brand-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 21px; letter-spacing: 0.02em; line-height: 1; }
+    .brand-sub { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); display: block; }
+    .nav-links { display: none; gap: 22px; font-size: 14px; font-weight: 600; }
+    .nav-links a { color: #F4E7DA; text-decoration: none; }
+    .nav-links a:hover { color: var(--gold); }
+    .lang-switch { display: inline-flex; border: 1px solid var(--gold); border-radius: 4px; overflow: hidden; }
+    .lang-switch button {
+      border: 0; background: transparent; color: #F4E7DA; padding: 5px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .lang-switch button.active { background: var(--gold); color: var(--burgundy-deep); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
+    .hero {
+      background: linear-gradient(155deg, var(--burgundy) 0%, var(--burgundy-deep) 100%);
+      color: #FFF8F0;
+      padding: 46px 0 42px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .hero-grid { display: grid; gap: 26px; align-items: center; }
+    .crest {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--gold);
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(36px, 6vw, 56px); line-height: 1.05; margin: 12px 0 14px;
+    }
+    .lead { color: #EBDAD0; font-size: 17px; max-width: 54ch; margin: 0 0 24px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 20px; border-radius: 5px; font-weight: 700; font-size: 14px;
+      text-decoration: none; border: 1.5px solid var(--gold);
+    }
+    .btn-gold { background: var(--gold); color: var(--burgundy-deep); }
+    .btn-outline { background: transparent; color: #FFF8F0; }
+    .supra-card {
+      background: rgba(255,248,240,0.06);
+      border: 1px solid rgba(198,147,75,0.45);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .supra-top { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(198,147,75,0.3); }
+    .supra-score { font-family: 'Playfair Display', Georgia, serif; font-size: 36px; font-weight: 800; color: var(--gold); }
+    .supra-row { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; padding: 7px 0; border-bottom: 1px solid rgba(255,248,240,0.08); }
+    .supra-row span { color: #D7BFB5; }
+    .supra-row strong { text-align: right; color: #FFF8F0; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--rule); }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--burgundy); }
+    h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(28px, 4.2vw, 40px); margin: 6px 0 12px; line-height: 1.1; }
+    .sample-pill {
+      display: inline-block; background: #FFF8EC; border: 1px solid var(--gold);
+      color: #6B4713; padding: 9px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; margin-bottom: 20px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tab-btn {
+      background: var(--white); border: 1.5px solid var(--rule); color: var(--ink);
+      padding: 8px 16px; border-radius: 5px; font-weight: 700; font-size: 13.5px; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--burgundy); color: #FFF8F0; border-color: var(--burgundy); }
+    .dish-grid { display: grid; gap: 14px; }
+    .dish {
+      background: var(--white); border: 1px solid var(--rule); border-radius: 8px; padding: 18px;
+      display: flex; justify-content: space-between; gap: 14px; align-items: flex-start;
+    }
+    .dish h3 { margin: 0 0 4px; font-size: 17px; }
+    .dish p { margin: 0; font-size: 14px; color: var(--muted); }
+    .dish-price {
+      font-weight: 700; font-size: 13px; color: var(--burgundy); background: var(--clay-2);
+      padding: 4px 10px; border-radius: 4px; white-space: nowrap;
+    }
+    .ritual-grid { display: grid; gap: 16px; }
+    .ritual-step {
+      background: var(--white); border: 1px solid var(--rule); border-top: 3px solid var(--burgundy);
+      border-radius: 8px; padding: 20px;
+    }
+    .ritual-num { font-family: 'Playfair Display', Georgia, serif; font-size: 28px; font-weight: 800; color: var(--gold); line-height: 1; margin-bottom: 8px; }
+    .wine-band {
+      background: var(--burgundy); color: #FFF8F0; border-radius: 12px; padding: 26px;
+      display: grid; gap: 18px;
+    }
+    .wine-card {
+      background: rgba(255,248,240,0.08); border: 1px solid rgba(198,147,75,0.4);
+      border-radius: 8px; padding: 16px;
+    }
+    footer { padding: 30px 0 40px; font-size: 13px; color: var(--muted); }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+      background: var(--burgundy-deep); padding: 10px 14px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar a { text-align: center; text-decoration: none; font-weight: 700; font-size: 13px; padding: 10px; border-radius: 5px; }
+    @media (min-width: 780px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
+      .dish-grid { grid-template-columns: 1fr 1fr; }
+      .ritual-grid { grid-template-columns: repeat(3, 1fr); }
+      .wine-band { grid-template-columns: repeat(3, 1fr); }
+      .mobile-bar { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230B0F17%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%2338BDF8%22>G</text></svg>" />
+</head>
+<body>
+  <div class="demo-ribbon" id="demoRibbon">
+    <span data-i18n="ribbon">Concept Demo prepared for Chinkalnia (Gdańsk) — built with verified public info &amp; sample placeholders.</span>
+    <button type="button" onclick="document.getElementById('demoRibbon').style.display='none'">✕</button>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" fill="#2D0B16" stroke="#C6934B" stroke-width="1.8"/>
+          <path d="M18 8c-3 6-8 9-8 14a8 8 0 0 0 16 0c0-5-5-8-8-14z" fill="none" stroke="#C6934B" stroke-width="1.8"/>
+          <path d="M15 11l3-3 3 3" fill="none" stroke="#FFF8F0" stroke-width="1.6"/>
+        </svg>
+        <div>
+          <span class="brand-title">Chinkalnia</span>
+          <span class="brand-sub">Georgian Kitchen • Tkacka 7/8</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#menu" data-i18n="navMenu">Khinkali &amp; Menu</a>
+        <a href="#ritual" data-i18n="navRitual">How to Eat Khinkali</a>
+        <a href="#wine" data-i18n="navWine">Georgian Wine</a>
+        <a href="#visit" data-i18n="navVisit">Visit</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="active" data-lang="en">EN</button>
+        <button type="button" data-lang="pl">PL</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="crest" data-i18n="badge">Tbilisi Hospitality • Gdańsk Old Town</div>
+          <h1 data-i18n="heroTitle">Hand-pleated khinkali, bubbling khachapuri &amp; Georgian wine.</h1>
+          <p class="lead" data-i18n="heroLead">Warm Caucasian spices, freshly baked cheese breads, and generous Georgian table culture just off ul. Długa on ul. Tkacka 7/8.</p>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="tel:+48573189707" data-i18n="ctaCall">Call +48 573 189 707</a>
+            <a class="btn btn-outline" href="#menu" data-i18n="ctaMenu">Explore Sample Menu</a>
+          </div>
+        </div>
+
+        <aside class="supra-card">
+          <div class="supra-top">
+            <div>
+              <div style="font-size:11.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold)" data-i18n="verLbl">Verified Rating</div>
+              <div class="supra-score">4.5 ★</div>
+            </div>
+            <div style="text-align:right;font-size:13px;color:#EBDAD0">
+              <strong style="color:#FFF8F0">6,334</strong> Google reviews<br/>
+              Tripadvisor 4.1/5 (150)
+            </div>
+          </div>
+          <div class="supra-row"><span data-i18n="lblAddr">Address</span><strong>ul. Tkacka 7/8, 80-836 Gdańsk</strong></div>
+          <div class="supra-row"><span data-i18n="lblPhone">Phone</span><strong><a href="tel:+48573189707" style="color:var(--gold);text-decoration:none">+48 573 189 707</a></strong></div>
+          <div class="supra-row"><span data-i18n="lblHours">Hours</span><strong data-i18n="hoursTbc">Owner to confirm hours</strong></div>
+          <div class="supra-row"><span data-i18n="lblBook">Reservations</span><strong data-i18n="bookNote">Call direct or confirm booking link</strong></div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="menu">
+      <div class="container">
+        <div class="eyebrow" data-i18n="menuEye">Supra Table Highlights</div>
+        <h2 data-i18n="menuTitle">Sample Georgian Menu</h2>
+        <div class="sample-pill" data-i18n="menuNotice">Sample menu — owner to confirm exact dishes, fillings &amp; PLN prices before launch.</div>
+        <div class="tabs" id="chTabs"></div>
+        <div class="dish-grid" id="chGrid"></div>
+      </div>
+    </section>
+
+    <section id="ritual">
+      <div class="container">
+        <div class="eyebrow" data-i18n="ritEye">The Georgian Way</div>
+        <h2 data-i18n="ritTitle">How to eat Khinkali without losing a drop</h2>
+        <div class="ritual-grid">
+          <div class="ritual-step">
+            <div class="ritual-num">01</div>
+            <h3 style="margin:0 0 6px" data-i18n="r1t">Use your hands, never a fork</h3>
+            <p style="margin:0;font-size:14px;color:var(--muted)" data-i18n="r1d">Hold the dumpling upside-down by its twisted dough handle (the kudi) — piercing it with a fork releases the rich broth inside.</p>
+          </div>
+          <div class="ritual-step">
+            <div class="ritual-num">02</div>
+            <h3 style="margin:0 0 6px" data-i18n="r2t">Take a small bite &amp; sip</h3>
+            <p style="margin:0;font-size:14px;color:var(--muted)" data-i18n="r2d">Nibble a small opening at the side, sip the spiced meat-and-herb broth, then enjoy the tender filling with cracked black pepper.</p>
+          </div>
+          <div class="ritual-step">
+            <div class="ritual-num">03</div>
+            <h3 style="margin:0 0 6px" data-i18n="r3t">Leave the dough tails on the plate</h3>
+            <p style="margin:0;font-size:14px;color:var(--muted)" data-i18n="r3d">Traditionally the thick twisted tops are left behind on your plate so everyone at the table can count how many you conquered.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wine">
+      <div class="container">
+        <div class="eyebrow" data-i18n="wineEye">8,000 Years of Winemaking</div>
+        <h2 data-i18n="wineTitle">Georgian Wine Pairing Guide (Sample)</h2>
+        <div class="wine-band">
+          <div class="wine-card">
+            <h3 style="margin:0 0 6px;color:var(--gold)">Saperavi (Dry Red)</h3>
+            <p style="margin:0;font-size:14px;color:#F1DFD6" data-i18n="w1">Deep blackberry and spice — pairs naturally with beef-and-pork khinkali and charcoal-grilled shashlik.</p>
+          </div>
+          <div class="wine-card">
+            <h3 style="margin:0 0 6px;color:var(--gold)">Kindzmarauli (Semi-Sweet Red)</h3>
+            <p style="margin:0;font-size:14px;color:#F1DFD6" data-i18n="w2">Velvety Kakheti classic with ripe cherry notes — a guest favourite alongside walnut badrijani and cheese khachapuri.</p>
+          </div>
+          <div class="wine-card">
+            <h3 style="margin:0 0 6px;color:var(--gold)">Qvevri Amber &amp; Lemonades</h3>
+            <p style="margin:0;font-size:14px;color:#F1DFD6" data-i18n="w3">Skin-contact clay-amphora amber wines plus tarragon &amp; pear Georgian lemonades. Current bottle list: owner to confirm.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="eyebrow" data-i18n="visitEye">Old Town Gdańsk</div>
+        <h2 data-i18n="visitTitle">Visit Chinkalnia on ul. Tkacka 7/8</h2>
+        <p style="color:var(--muted);max-width:58ch;margin:0 0 18px" data-i18n="visitDesc">Steps from the Great Armoury and ul. Długa — call +48 573 189 707 to check table availability for groups and weekend evenings.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="https://maps.google.com/?q=Chinkalnia+ul.+Tkacka+7/8+Gdansk" target="_blank" rel="noopener" data-i18n="openMaps">Google Maps Directions</a>
+          <a class="btn" style="color:var(--burgundy);border-color:var(--burgundy)" href="tel:+48573189707">+48 573 189 707</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Chinkalnia Restauracja Gruzińska</strong> • ul. Tkacka 7/8, 80-836 Gdańsk • Concept demo built with verified public info &amp; sample menu placeholders.
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+48573189707" style="background:var(--gold);color:var(--burgundy-deep)" data-i18n="mobCall">Call +48 573 189 707</a>
+    <a href="https://maps.google.com/?q=Chinkalnia+ul.+Tkacka+7/8+Gdansk" target="_blank" rel="noopener" style="background:rgba(255,248,240,0.14);color:#FFF8F0" data-i18n="mobMap">Directions</a>
+  </div>
+
+  <script>
+    const I18N = {
+      en: {
+        ribbon: "Concept Demo prepared for Chinkalnia (Gdańsk) — built with verified public info & sample placeholders.",
+        navMenu: "Khinkali & Menu", navRitual: "How to Eat Khinkali", navWine: "Georgian Wine", navVisit: "Visit",
+        badge: "Tbilisi Hospitality • Gdańsk Old Town",
+        heroTitle: "Hand-pleated khinkali, bubbling khachapuri & Georgian wine.",
+        heroLead: "Warm Caucasian spices, freshly baked cheese breads, and generous Georgian table culture just off ul. Długa on ul. Tkacka 7/8.",
+        ctaCall: "Call +48 573 189 707", ctaMenu: "Explore Sample Menu",
+        verLbl: "Verified Rating", lblAddr: "Address", lblPhone: "Phone", lblHours: "Hours",
+        hoursTbc: "Owner to confirm hours", lblBook: "Reservations", bookNote: "Call direct or confirm booking link",
+        menuEye: "Supra Table Highlights", menuTitle: "Sample Georgian Menu",
+        menuNotice: "Sample menu — owner to confirm exact dishes, fillings & PLN prices before launch.",
+        ritEye: "The Georgian Way", ritTitle: "How to eat Khinkali without losing a drop",
+        r1t: "Use your hands, never a fork", r1d: "Hold the dumpling upside-down by its twisted dough handle (the kudi) — piercing it with a fork releases the rich broth inside.",
+        r2t: "Take a small bite & sip", r2d: "Nibble a small opening at the side, sip the spiced meat-and-herb broth, then enjoy the tender filling with cracked black pepper.",
+        r3t: "Leave the dough tails on the plate", r3d: "Traditionally the thick twisted tops are left behind on your plate so everyone at the table can count how many you conquered.",
+        wineEye: "8,000 Years of Winemaking", wineTitle: "Georgian Wine Pairing Guide (Sample)",
+        w1: "Deep blackberry and spice — pairs naturally with beef-and-pork khinkali and charcoal-grilled shashlik.",
+        w2: "Velvety Kakheti classic with ripe cherry notes — a guest favourite alongside walnut badrijani and cheese khachapuri.",
+        w3: "Skin-contact clay-amphora amber wines plus tarragon & pear Georgian lemonades. Current bottle list: owner to confirm.",
+        visitEye: "Old Town Gdańsk", visitTitle: "Visit Chinkalnia on ul. Tkacka 7/8",
+        visitDesc: "Steps from the Great Armoury and ul. Długa — call +48 573 189 707 to check table availability for groups and weekend evenings.",
+        openMaps: "Google Maps Directions", mobCall: "Call Restaurant", mobMap: "Directions"
+      },
+      pl: {
+        ribbon: "Wersja koncepcyjna dla Chinkalnia Gdańsk — zweryfikowane dane publiczne i przykładowa karta dań.",
+        navMenu: "Chinkali i Menu", navRitual: "Jak jeść chinkali", navWine: "Wina gruzińskie", navVisit: "Dojazd",
+        badge: "Gruzińska Gościnność • Główne Miasto",
+        heroTitle: "Ręcznie lepione chinkali, chaczapuri i gruzińskie wino.",
+        heroLead: "Aromatyczne przyprawy Kaukazu, wypiekane na świeżo chaczapuri i atmosfera prawdziwej gruzińskiej supry przy ul. Tkackiej 7/8.",
+        ctaCall: "Zadzwoń +48 573 189 707", ctaMenu: "Zobacz przykładowe menu",
+        verLbl: "Zweryfikowana ocena", lblAddr: "Adres", lblPhone: "Telefon", lblHours: "Godziny",
+        hoursTbc: "Do potwierdzenia przez właściciela", lblBook: "Rezerwacje", bookNote: "Telefonicznie lub link do potwierdzenia",
+        menuEye: "Klasyki gruzińskiego stołu", menuTitle: "Przykładowe Menu Gruzińskie",
+        menuNotice: "Przykładowe menu — właściciel potwierdza pełną kartę i ceny w PLN przed publikacją.",
+        ritEye: "Tradycja z Tbilisi", ritTitle: "Jak jeść chinkali, by nie uronić ani kropli",
+        r1t: "Rękami, nigdy widelcem", r1d: "Chwyć pierożek za zwinięty ogonek (kudi) — przekłucie widelcem sprawi, że aromatyczny bulion wypłynie na talerz.",
+        r2t: "Nadgryź i wypij bulion", r2d: "Delikatnie nadgryź bok ciasta, wypij gorący rosół z kolendrą i dopraw świeżo mielonym czarnym pieprzem.",
+        r3t: "Ogonki zostaw na talerzu", r3d: "Tradycyjnie grubych ogonków z ciasta się nie zjada — służą do policzenia, ile chinkali udało się zjeść.",
+        wineEye: "8000 lat tradycji winiarskiej", wineTitle: "Przewodnik po winach gruzińskich (Przykład)",
+        w1: "Głęboka jeżyna i przyprawy — naturalny duet do chinkali mięsnych i szaszłyków z rusztu.",
+        w2: "Aksamitny półsłodki klasyk z Kachetii — ulubiony wybór do chaczapuri i bakłażanów z orzechami.",
+        w3: "Bursztynowe wina z glinianych amfor qvevri oraz gruzińskie lemoniady estragonowe i gruszkowe. Lista win: do potwierdzenia.",
+        visitEye: "Główne Miasto Gdańsk", visitTitle: "Odwiedź Chinkalnię przy ul. Tkackiej 7/8",
+        visitDesc: "Kilka kroków od Wielkiej Zbrojowni i ul. Długiej — zadzwoń +48 573 189 707, aby zapytać o wolny stolik.",
+        openMaps: "Nawiguj w Google Maps", mobCall: "Zadzwoń", mobMap: "Nawiguj"
+      }
+    };
+
+    const CH_MENU = {
+      khinkali: {
+        label: { en: "Khinkali", pl: "Chinkali" },
+        items: [
+          { name: { en: "Classic Beef & Pork Khinkali", pl: "Chinkali klasyczne (wołowina-wieprzowina)" }, desc: { en: "Hand-pleated dumplings filled with seasoned minced meat, fresh herbs & rich broth.", pl: "Ręcznie lepione sakiewki z soczystym mięsem, kolendrą i gorącym bulionem." } },
+          { name: { en: "Lamb & Coriander Khinkali", pl: "Chinkali z jagnięciną i kolendrą" }, desc: { en: "Mountain-style spiced lamb filling with fresh coriander and black pepper.", pl: "Aromatyczny farsz jagnięcy z przyprawami kaukaskimi i świeżą kolendrą." } },
+          { name: { en: "Sulguni Cheese Khinkali (V)", pl: "Chinkali z serem sulguni (Wege)" }, desc: { en: "Melted Georgian sulguni & cottage cheese filling for vegetarian guests.", pl: "Ciągnący się gruziński ser sulguni w delikatnym cieście." } }
+        ]
+      },
+      khachapuri: {
+        label: { en: "Khachapuri & Starters", pl: "Chaczapuri i Przystawki" },
+        items: [
+          { name: { en: "Adjarian Khachapuri", pl: "Chaczapuri Adżarskie" }, desc: { en: "Golden boat-shaped bread baked with bubbling sulguni cheese, egg yolk & butter.", pl: "Wypiekana łódeczka z ciągnącym się serem sulguni, żółtkiem i masłem." } },
+          { name: { en: "Imeretian Khachapuri", pl: "Chaczapuri Imeretyńskie" }, desc: { en: "Round soft flatbread generously stuffed with salty Georgian cheese.", pl: "Okrągły placek obficie wypełniony tradycyjnym gruzińskim serem." } },
+          { name: { en: "Badrijani (Walnut Eggplant)", pl: "Badrijani (Bakłażan z pastą orzechową)" }, desc: { en: "Roasted eggplant rolls filled with spiced walnut-garlic paste & pomegranate.", pl: "Roladki z bakłażana z pastą z orzechów włoskich, czosnkiem i granatem." } }
+        ]
+      },
+      mains: {
+        label: { en: "Hot Mains & Grill", pl: "Dania Gorące i Grill" },
+        items: [
+          { name: { en: "Chakhokhbili", pl: "Czachochbili" }, desc: { en: "Slow-braised chicken in ripe tomato, tarragon, coriander & Georgian spice sauce.", pl: "Kurczak duszony w aromatycznym sosie pomidorowym z ziołami Kaukazu." } },
+          { name: { en: "Georgian Shashlik", pl: "Szaszłyk gruziński" }, desc: { en: "Marinated grilled skewers served with pickled red onion & adjika sauce.", pl: "Marynowane mięso z grilla podawane z czerwoną cebulką i sosem adżika." } }
+        ]
+      }
+    };
+
+    let lang = 'en', activeTab = 'khinkali';
+    function renderCh() {
+      document.getElementById('chTabs').innerHTML = Object.entries(CH_MENU).map(([k, v]) =>
+        `<button type="button" class="tab-btn ${k === activeTab ? 'active' : ''}" onclick="setTab('${k}')">${v.label[lang]}</button>`
+      ).join('');
+      const priceTbc = lang === 'pl' ? 'Cena: do potw.' : 'Price: TBC';
+      document.getElementById('chGrid').innerHTML = CH_MENU[activeTab].items.map(it => `
+        <article class="dish">
+          <div><h3>${it.name[lang]}</h3><p>${it.desc[lang]}</p></div>
+          <span class="dish-price">${priceTbc}</span>
+        </article>
+      `).join('');
+    }
+    window.setTab = (k) => { activeTab = k; renderCh(); };
+    function setLang(l) {
+      lang = l; document.documentElement.lang = l;
+      document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (I18N[l][el.dataset.i18n]) el.textContent = I18N[l][el.dataset.i18n]; });
+      renderCh();
+    }
+    document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    setLang('en');
+  </script>
+</body>
+</html>
