@@ -1,0 +1,663 @@
+{
+  "meta": {
+    "source": "bar-turystyczny.pl/menu/",
+    "currency": "PLN",
+    "note": {
+      "pl": "Ceny zweryfikowane z publicznego menu bar-turystyczny.pl — aktualną dostępność i ceny potwierdzamy codziennie na tablicy przy ul. Szerokiej 8/10.",
+      "en": "Prices verified from the public menu on bar-turystyczny.pl — daily availability and final prices are confirmed on the wall board at ul. Szeroka 8/10.",
+      "de": "Preise laut öffentlicher Speisekarte auf bar-turystyczny.pl — tagesaktuelle Verfügbarkeit und Preise gelten an der Tafel in der ul. Szeroka 8/10."
+    }
+  },
+  "presets": [
+    {
+      "id": "classic-lunch",
+      "name": {
+        "pl": "Klasyczny obiad gdański",
+        "en": "Classic Gdańsk Lunch",
+        "de": "Klassisches Danziger Mittagessen"
+      },
+      "desc": {
+        "pl": "Pomidorowa + Schabowy + Ziemniaki + Mizeria + Kompot",
+        "en": "Tomato soup + Pork cutlet + Potatoes + Mizeria + Kompot",
+        "de": "Tomatensuppe + Schnitzel + Kartoffeln + Gurkensalat + Kompott"
+      },
+      "items": [
+        "pomidorowa",
+        "schabowy",
+        "ziemniaki",
+        "mizeria",
+        "kompot"
+      ]
+    },
+    {
+      "id": "veg-classic",
+      "name": {
+        "pl": "Wege klasyk z tablicy",
+        "en": "Vegetarian Milk-Bar Classic",
+        "de": "Vegetarischer Milchbar-Klassiker"
+      },
+      "desc": {
+        "pl": "Żurek + Pierogi ruskie (8 szt.) + Kompot",
+        "en": "Żurek sour soup + Pierogi ruskie (8 pcs) + Kompot",
+        "de": "Żurek-Suppe + Pierogi Ruskie (8 Stk.) + Kompott"
+      },
+      "items": [
+        "zurek",
+        "pierogi-ruskie",
+        "kompot"
+      ]
+    },
+    {
+      "id": "sweet-afternoon",
+      "name": {
+        "pl": "Słodki mleczak",
+        "en": "Sweet Canteen Treat",
+        "de": "Süße Milchbar-Pause"
+      },
+      "desc": {
+        "pl": "Leniwe pierogi + Naleśniki ze śmietaną + Kawa",
+        "en": "Leniwe cheese dumplings + Sweet crêpes + Coffee",
+        "de": "Quarkklöße + Süße Pfannkuchen + Kaffee"
+      },
+      "items": [
+        "leniwe",
+        "nalesniki-sweet",
+        "kawa-mala"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "pomidorowa",
+      "cat": "soups",
+      "price": 12,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Pomidorowa z makaronem",
+      "en": "Homemade tomato soup with noodles",
+      "de": "Hausgemachte Tomatensuppe mit Nudeln"
+    },
+    {
+      "id": "rosol",
+      "cat": "soups",
+      "price": 12,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Rosół z makaronem",
+      "en": "Traditional golden chicken noodle broth",
+      "de": "Traditionelle Hühnerbrühe mit Nudeln"
+    },
+    {
+      "id": "zurek",
+      "cat": "soups",
+      "price": 14,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Żurek",
+      "en": "Traditional Polish fermented sour rye soup",
+      "de": "Traditionelle polnische Sauermehlsuppe (Żurek)"
+    },
+    {
+      "id": "barszcz",
+      "cat": "soups",
+      "price": 13,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Barszcz ukraiński",
+      "en": "Hearty beetroot & vegetable borscht",
+      "de": "Herzhafte Rote-Bete-Suppe nach ukrainischer Art"
+    },
+    {
+      "id": "ogorkowa",
+      "cat": "soups",
+      "price": 12,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Ogórkowa",
+      "en": "Tangy fermented dill-pickle soup",
+      "de": "Polnische Salzgurkensuppe"
+    },
+    {
+      "id": "krupnik",
+      "cat": "soups",
+      "price": 14,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Krupnik",
+      "en": "Traditional Polish pearl-barley & root soup",
+      "de": "Traditionelle Graupensuppe"
+    },
+    {
+      "id": "flaki",
+      "cat": "soups",
+      "price": 16,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Flaki",
+      "en": "Spiced Polish beef-tripe stew",
+      "de": "Würzige polnische Kuttelsuppe"
+    },
+    {
+      "id": "grochowa",
+      "cat": "soups",
+      "price": 13,
+      "tags": [],
+      "pl": "Grochowa",
+      "en": "Hearty split-pea soup",
+      "de": "Deftige Erbsensuppe"
+    },
+    {
+      "id": "jarzynowa",
+      "cat": "soups",
+      "price": 12,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Jarzynowa",
+      "en": "Seasonal garden vegetable soup",
+      "de": "Hausgemachte Gemüsesuppe"
+    },
+    {
+      "id": "kapusniak",
+      "cat": "soups",
+      "price": 12,
+      "tags": [],
+      "pl": "Kapuśniak",
+      "en": "Traditional sauerkraut & potato soup",
+      "de": "Traditionelle Sauerkrautsuppe"
+    },
+    {
+      "id": "kalafiorowa",
+      "cat": "soups",
+      "price": 13,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Kalafiorowa",
+      "en": "Creamy cauliflower & dill soup",
+      "de": "Blumenkohlsuppe mit frischem Dill"
+    },
+    {
+      "id": "fasolowa",
+      "cat": "soups",
+      "price": 13,
+      "tags": [],
+      "pl": "Fasolowa",
+      "en": "Rich white-bean soup",
+      "de": "Herzhafte Bohnensuppe"
+    },
+    {
+      "id": "pierogi-ruskie",
+      "cat": "pierogi",
+      "price": 22,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Pierogi ruskie (8 szt.)",
+      "en": "Hand-pinched potato & farmer's cheese pierogi (8 pcs)",
+      "de": "Handgemachte Pierogi Ruskie mit Kartoffeln & Quark (8 Stk.)"
+    },
+    {
+      "id": "pierogi-miesem",
+      "cat": "pierogi",
+      "price": 22,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Pierogi z mięsem (8 szt.)",
+      "en": "Hand-pinched savoury minced-meat pierogi (8 pcs)",
+      "de": "Handgemachte Pierogi mit Fleischfüllung (8 Stk.)"
+    },
+    {
+      "id": "leniwe",
+      "cat": "pierogi",
+      "price": 14,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Leniwe pierogi ze śmietaną i cukrem",
+      "en": "Soft farmer's cheese dumplings with sour cream & sugar",
+      "de": "Süße Quarkklöße mit saurer Sahne und Zucker"
+    },
+    {
+      "id": "nalesniki-sweet",
+      "cat": "pierogi",
+      "price": 12,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Naleśniki ze śmietaną i cukrem (2 szt.)",
+      "en": "Golden crêpes with sour cream & sugar (2 pcs)",
+      "de": "Goldene Eierpfannkuchen mit Rahm und Zucker (2 Stk.)"
+    },
+    {
+      "id": "nalesniki-kapusta",
+      "cat": "pierogi",
+      "price": 12,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Naleśniki z kapustą i grzybami (2 szt.)",
+      "en": "Savoury crêpes filled with cabbage & mushrooms (2 pcs)",
+      "de": "Herzhafte Pfannkuchen mit Kraut und Pilzen (2 Stk.)"
+    },
+    {
+      "id": "placki-jablka",
+      "cat": "pierogi",
+      "price": 12,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Placki z jabłkami (2 szt.)",
+      "en": "Fluffy apple fritters dusted with sugar (2 pcs)",
+      "de": "Apfelpfannkuchen mit Puderzucker (2 Stk.)"
+    },
+    {
+      "id": "placek-pieczarki",
+      "cat": "pierogi",
+      "price": 25,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Placek ziemniaczany z sosem pieczarkowym",
+      "en": "Crisp potato pancake with creamy mushroom sauce",
+      "de": "Knuspriger Kartoffelpuffer mit Champignonsoße"
+    },
+    {
+      "id": "paszteciki",
+      "cat": "pierogi",
+      "price": 15,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Paszteciki jajeczne (2 szt.)",
+      "en": "Breaded savoury crêpe patties with egg & onion (2 pcs)",
+      "de": "Panierte Pfannkuchen mit Ei-Zwiebel-Füllung (2 Stk.)"
+    },
+    {
+      "id": "kotlet-rybny",
+      "cat": "pierogi",
+      "price": 20,
+      "tags": [
+        "fish"
+      ],
+      "pl": "Kotlet rybny",
+      "en": "Baltic-style pan-fried fish cake",
+      "de": "Gebratene Fischfrikadelle"
+    },
+    {
+      "id": "dorsz",
+      "cat": "pierogi",
+      "price": 10,
+      "tags": [
+        "fish"
+      ],
+      "unit": "100 g",
+      "pl": "Dorsz (100 g)",
+      "en": "Baltic cod fillet (per 100 g)",
+      "de": "Ostseedorsch (pro 100 g)"
+    },
+    {
+      "id": "schabowy",
+      "cat": "mains",
+      "price": 20,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Kotlet schabowy",
+      "en": "Classic golden breaded pork cutlet",
+      "de": "Klassisches paniertes Schweineschnitzel (Schabowy)"
+    },
+    {
+      "id": "mielony",
+      "cat": "mains",
+      "price": 16,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Kotlet mielony",
+      "en": "Home-style pan-fried Polish pork patty",
+      "de": "Hausgemachte polnische Frikadelle"
+    },
+    {
+      "id": "golabek",
+      "cat": "mains",
+      "price": 24,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Gołąbek z sosem pomidorowym (2 szt.)",
+      "en": "Stuffed cabbage rolls in rich tomato sauce (2 pcs)",
+      "de": "Kohlrouladen mit Hackfleisch & Reis in Tomatensoße (2 Stk.)"
+    },
+    {
+      "id": "devolaille",
+      "cat": "mains",
+      "price": 23,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Kotlet De Volaille",
+      "en": "Crisp chicken Kiev filled with herb butter",
+      "de": "Panierte Hähnchenroulade mit Kräuterbutter"
+    },
+    {
+      "id": "gulasz",
+      "cat": "mains",
+      "price": 22,
+      "tags": [],
+      "pl": "Gulasz wieprzowy",
+      "en": "Slow-braised Polish pork goulash",
+      "de": "Langsam geschmortes Schweinegulasch"
+    },
+    {
+      "id": "zraz",
+      "cat": "mains",
+      "price": 25,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Zraz wołowy",
+      "en": "Braised beef roulade stuffed with pickle, onion & bacon",
+      "de": "Rinderroulade gefüllt mit Salzgurke, Zwiebel & Speck"
+    },
+    {
+      "id": "placek-cygansku",
+      "cat": "mains",
+      "price": 36,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Placek po cygańsku",
+      "en": "Giant crisp potato pancake topped with pork goulash",
+      "de": "Großer Kartoffelpuffer mit deftigem Gulasch"
+    },
+    {
+      "id": "pulpety",
+      "cat": "mains",
+      "price": 21,
+      "tags": [],
+      "pl": "Pulpety drobiowe w sosie koperkowym",
+      "en": "Tender poultry meatballs in fresh dill sauce",
+      "de": "Geflügelklößchen in frischer Dillsoße"
+    },
+    {
+      "id": "kluski-miesem",
+      "cat": "mains",
+      "price": 25,
+      "tags": [],
+      "pl": "Kluski z mięsem (4 szt.)",
+      "en": "Potato-dough dumplings stuffed with seasoned meat (4 pcs)",
+      "de": "Kartoffelklöße mit würziger Fleischfüllung (4 Stk.)"
+    },
+    {
+      "id": "indyk-grzyby",
+      "cat": "mains",
+      "price": 22,
+      "tags": [],
+      "pl": "Pieczeń z indyka w sosie podgrzybkowym",
+      "en": "Roast turkey breast in wild-mushroom sauce",
+      "de": "Putenbraten in Waldpilzsoße"
+    },
+    {
+      "id": "jajecznica",
+      "cat": "breakfast",
+      "price": 10,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Jajecznica z 3 jaj",
+      "en": "Fluffy scrambled eggs (3 eggs)",
+      "de": "Rührei aus 3 Eiern"
+    },
+    {
+      "id": "omlet",
+      "cat": "breakfast",
+      "price": 18,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Omlet ze śmietaną i cukrem",
+      "en": "Sweet fluffy omelette with sour cream & sugar",
+      "de": "Süßes Omelette mit Rahm und Zucker"
+    },
+    {
+      "id": "twarozek",
+      "cat": "breakfast",
+      "price": 9,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Twarożek ze szczypiorkiem",
+      "en": "Fresh Polish cottage cheese with chives",
+      "de": "Frischer Quark mit Schnittlauch"
+    },
+    {
+      "id": "salatka-jarzynowa",
+      "cat": "breakfast",
+      "price": 12,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Sałatka jarzynowa z majonezem",
+      "en": "Classic Polish root-vegetable & egg salad",
+      "de": "Klassischer polnischer Gemüsesalat"
+    },
+    {
+      "id": "sledz",
+      "cat": "breakfast",
+      "price": 11,
+      "tags": [
+        "fish",
+        "classic"
+      ],
+      "pl": "Śledź w śmietanie",
+      "en": "Baltic herring in sour cream & onion",
+      "de": "Ostseehering in saurer Sahne"
+    },
+    {
+      "id": "fasolka-bretonsku",
+      "cat": "breakfast",
+      "price": 17,
+      "tags": [
+        "classic"
+      ],
+      "pl": "Fasolka po bretońsku",
+      "en": "Hearty white beans baked with sausage & tomato",
+      "de": "Deftige Bohnen in Tomatensoße mit Wurst"
+    },
+    {
+      "id": "bulka-szynka",
+      "cat": "breakfast",
+      "price": 7,
+      "tags": [],
+      "pl": "Bułka z szynką",
+      "en": "Fresh bread roll with ham",
+      "de": "Frisches Brötchen mit Schinken"
+    },
+    {
+      "id": "bulka-ser",
+      "cat": "breakfast",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Bułka z serem",
+      "en": "Fresh bread roll with yellow cheese",
+      "de": "Frisches Brötchen mit Käse"
+    },
+    {
+      "id": "ziemniaki",
+      "cat": "sides",
+      "price": 7,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Ziemniaki",
+      "en": "Boiled potatoes with fresh dill",
+      "de": "Salzkartoffeln mit frischem Dill"
+    },
+    {
+      "id": "kasza",
+      "cat": "sides",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Kasza gryczana",
+      "en": "Toasted Polish buckwheat groats",
+      "de": "Buchweizengrütze (Kasza)"
+    },
+    {
+      "id": "mizeria",
+      "cat": "sides",
+      "price": 7,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Mizeria",
+      "en": "Crisp sliced cucumbers in sour cream & dill",
+      "de": "Polnischer Gurkensalat mit Rahm und Dill"
+    },
+    {
+      "id": "buraczki",
+      "cat": "sides",
+      "price": 7,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Buraczki zasmażane",
+      "en": "Warm braised grated beetroot",
+      "de": "Warme geschmorte Rote Bete"
+    },
+    {
+      "id": "kapusta",
+      "cat": "sides",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Kapusta zasmażana",
+      "en": "Warm braised white cabbage",
+      "de": "Warmes geschmortes Weißkraut"
+    },
+    {
+      "id": "surowki",
+      "cat": "sides",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Surówki dnia",
+      "en": "Fresh house-made raw salads",
+      "de": "Hausgemachte Rohkostsalate"
+    },
+    {
+      "id": "frytki",
+      "cat": "sides",
+      "price": 10,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Frytki (150 g)",
+      "en": "Golden chips / fries (150 g)",
+      "de": "Pommes Frites (150 g)"
+    },
+    {
+      "id": "kompot",
+      "cat": "desserts",
+      "price": 7,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Kompot domowy",
+      "en": "House-stewed seasonal fruit kompot",
+      "de": "Hausgemachtes Fruchtkompott"
+    },
+    {
+      "id": "ciastko",
+      "cat": "desserts",
+      "price": 10,
+      "tags": [
+        "veg",
+        "classic"
+      ],
+      "pl": "Ciasto domowe",
+      "en": "Slice of house-baked Polish cake",
+      "de": "Stück hausgebackener Kuchen"
+    },
+    {
+      "id": "herbata",
+      "cat": "desserts",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Herbata",
+      "en": "Hot black tea",
+      "de": "Tasse Tee"
+    },
+    {
+      "id": "kawa-mala",
+      "cat": "desserts",
+      "price": 9,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Kawa mała",
+      "en": "Small brewed coffee",
+      "de": "Kleiner Kaffee"
+    },
+    {
+      "id": "kawa-duza",
+      "cat": "desserts",
+      "price": 11,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Kawa duża",
+      "en": "Large brewed coffee",
+      "de": "Großer Kaffee"
+    },
+    {
+      "id": "budyn",
+      "cat": "desserts",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Budyń",
+      "en": "Warm classic Polish pudding",
+      "de": "Warmer Pudding"
+    },
+    {
+      "id": "galaretka",
+      "cat": "desserts",
+      "price": 7,
+      "tags": [
+        "veg"
+      ],
+      "pl": "Galaretka owocowa",
+      "en": "Chilled fruit jelly",
+      "de": "Fruchtgelee"
+    }
+  ]
+}

@@ -3,20 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Turystyczny Bar Mleczny — Gdańsk, ul. Szeroka 8/10 | Traditional Polish Milk Bar</title>
-  <meta name="description" content="Turystyczny Bar Mleczny on ul. Szeroka 8/10 in Gdańsk Old Town. Iconic Polish milk bar rated 4.4★ across 9,942 Google reviews. Fast daily-tray menu in PL, EN & DE." />
-  <meta property="og:title" content="Turystyczny Bar Mleczny — Gdańsk Old Town (ul. Szeroka 8/10)" />
-  <meta property="og:description" content="Iconic Polish milk bar in the heart of Gdańsk Old Town. Verified 4.4★ (9,942 Google reviews). Concept demo with PL/EN/DE daily tray menu." />
+  <title>Bar Turystyczny — Tradycyjna polska kuchnia od 1956 · ul. Szeroka 8/10, Gdańsk</title>
+  <meta name="description" content="Kultowy gdański bar mleczny przy ul. Szerokiej 8/10 działający od 1956 roku. Domowe zupy, ręcznie lepione pierogi, schabowy, naleśniki i kompot codziennie 8:00–18:00." />
+  <meta property="og:title" content="Bar Turystyczny Gdańsk — Domowa kuchnia od 1956 roku" />
+  <meta property="og:description" content="Rodzinny bar mleczny na Głównym Mieście: świeże zupy, ręcznie lepione pierogi, tradycyjne obiady i kompot codziennie 8:00–18:00." />
   <meta property="og:type" content="restaurant" />
+  <meta property="og:image" content="./assets/img/og-image.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b52b22' stroke='%231c1a17' stroke-width='4'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='22' fill='%23fffdf8'%3EBT%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#b52b22" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Restaurant",
-    "name": "Turystyczny Bar Mleczny",
-    "servesCuisine": "Polish",
+    "name": "Bar Turystyczny",
+    "alternateName": "Turystyczny Bar Mleczny",
+    "description": "Iconic family-run Polish milk bar on ul. Szeroka in Gdańsk Old Town, serving scratch-cooked Polish soups, handmade pierogi, and home-style lunches since 1956.",
+    "servesCuisine": ["Polish", "Traditional Polish", "Milk Bar"],
+    "priceRange": "$",
+    "telephone": "+48 58 301 60 13",
+    "email": "bar.turystyczny@wp.pl",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "ul. Szeroka 8/10",
@@ -24,7 +35,14 @@
       "postalCode": "80-835",
       "addressCountry": "PL"
     },
-    "telephone": "+48 58 301 60 13",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.4",
@@ -32,612 +50,372 @@
     }
   }
   </script>
-  <style>
-    :root {
-      --paper: #F7F1E3;
-      --paper-2: #EFE6D2;
-      --ink: #1F1B18;
-      --muted: #5D534A;
-      --crimson: #B8332A;
-      --crimson-dark: #8E221B;
-      --ochre: #D48C2E;
-      --rule: #D6C8AE;
-      --card: #FFFDF8;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      line-height: 1.55;
-      overflow-x: hidden;
-      background-image: radial-gradient(rgba(31,27,24,0.035) 1px, transparent 0);
-      background-size: 18px 18px;
-      padding-bottom: 72px;
-    }
-    .demo-ribbon {
-      background: #1F1B18;
-      color: #F7F1E3;
-      font-size: 12px;
-      padding: 8px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .demo-ribbon button {
-      background: transparent;
-      border: 1px solid rgba(247,241,227,0.35);
-      color: #F7F1E3;
-      border-radius: 4px;
-      padding: 2px 8px;
-      cursor: pointer;
-      font-size: 12px;
-      flex-shrink: 0;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: rgba(247,241,227,0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 2px solid var(--ink);
-    }
-    .nav-wrap {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 12px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-    }
-    .brand-title {
-      font-family: 'Fraunces', Georgia, serif;
-      font-weight: 800;
-      font-size: 18px;
-      letter-spacing: -0.02em;
-      line-height: 1.05;
-    }
-    .brand-sub {
-      display: block;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--crimson);
-      font-weight: 700;
-    }
-    .nav-links {
-      display: none;
-      gap: 20px;
-      font-size: 14px;
-      font-weight: 600;
-    }
-    .nav-links a { color: var(--ink); text-decoration: none; }
-    .nav-links a:hover { color: var(--crimson); }
-    .lang-switch {
-      display: inline-flex;
-      border: 1.5px solid var(--ink);
-      border-radius: 6px;
-      overflow: hidden;
-      background: var(--card);
-    }
-    .lang-switch button {
-      border: 0;
-      background: transparent;
-      padding: 5px 9px;
-      font-weight: 700;
-      font-size: 12px;
-      cursor: pointer;
-      color: var(--ink);
-    }
-    .lang-switch button.active {
-      background: var(--crimson);
-      color: #FFFDF8;
-    }
-    .container { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
-    .hero {
-      padding: 36px 0 32px;
-      border-bottom: 2px solid var(--ink);
-    }
-    .hero-grid {
-      display: grid;
-      gap: 24px;
-      align-items: center;
-    }
-    .poster-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--crimson);
-      color: #FFFDF8;
-      padding: 5px 12px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      border-radius: 3px;
-    }
-    h1 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-weight: 800;
-      font-size: clamp(34px, 6vw, 58px);
-      line-height: 1.02;
-      margin: 14px 0 14px;
-      letter-spacing: -0.025em;
-    }
-    .hero-lead {
-      font-size: 17px;
-      color: var(--muted);
-      max-width: 56ch;
-      margin: 0 0 22px;
-    }
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 18px;
-      font-weight: 700;
-      font-size: 14px;
-      border-radius: 6px;
-      text-decoration: none;
-      border: 2px solid var(--ink);
-      cursor: pointer;
-    }
-    .btn-primary { background: var(--crimson); color: #FFFDF8; border-color: var(--crimson); }
-    .btn-primary:hover { background: var(--crimson-dark); }
-    .btn-outline { background: var(--card); color: var(--ink); }
-    .poster-card {
-      background: var(--card);
-      border: 2px solid var(--ink);
-      box-shadow: 6px 6px 0 var(--ink);
-      padding: 22px;
-      border-radius: 8px;
-    }
-    .poster-card-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-bottom: 1.5px dashed var(--rule);
-      padding-bottom: 10px;
-      margin-bottom: 14px;
-    }
-    .rating-big {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 32px;
-      font-weight: 800;
-      color: var(--crimson);
-    }
-    .stat-list {
-      display: grid;
-      gap: 10px;
-      font-size: 14px;
-    }
-    .stat-item {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      border-bottom: 1px solid var(--paper-2);
-      padding-bottom: 8px;
-    }
-    .stat-item span:first-child { color: var(--muted); }
-    .stat-item strong { text-align: right; }
-    section { padding: 44px 0; border-bottom: 1.5px solid var(--rule); }
-    .section-eyebrow {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--crimson);
-      margin-bottom: 6px;
-    }
-    h2 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: clamp(26px, 4vw, 38px);
-      margin: 0 0 12px;
-      line-height: 1.1;
-    }
-    .placeholder-banner {
-      background: #FFF6E0;
-      border: 1.5px solid var(--ochre);
-      color: #6B4308;
-      padding: 10px 14px;
-      border-radius: 6px;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 18px;
-      display: inline-block;
-    }
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-    .tab-btn {
-      background: var(--card);
-      border: 1.5px solid var(--ink);
-      padding: 8px 14px;
-      font-weight: 700;
-      font-size: 13px;
-      border-radius: 999px;
-      cursor: pointer;
-      color: var(--ink);
-    }
-    .tab-btn.active { background: var(--ink); color: var(--paper); }
-    .menu-grid {
-      display: grid;
-      gap: 12px;
-    }
-    .dish-card {
-      background: var(--card);
-      border: 1.5px solid var(--rule);
-      border-radius: 8px;
-      padding: 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 14px;
-    }
-    .dish-name { font-weight: 800; font-size: 16px; margin: 0 0 4px; }
-    .dish-desc { font-size: 13.5px; color: var(--muted); margin: 0; }
-    .dish-tag {
-      display: inline-block;
-      margin-top: 6px;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 4px;
-      background: var(--paper-2);
-      color: var(--ink);
-    }
-    .dish-price {
-      font-family: 'Fraunces', Georgia, serif;
-      font-weight: 800;
-      font-size: 15px;
-      color: var(--crimson);
-      white-space: nowrap;
-      background: #FDECEB;
-      padding: 4px 10px;
-      border-radius: 4px;
-    }
-    .steps-grid {
-      display: grid;
-      gap: 14px;
-    }
-    .step-box {
-      background: var(--card);
-      border: 1.5px solid var(--ink);
-      border-radius: 8px;
-      padding: 18px;
-    }
-    .step-num {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 26px;
-      font-weight: 800;
-      color: var(--crimson);
-      line-height: 1;
-      margin-bottom: 6px;
-    }
-    .info-grid { display: grid; gap: 18px; }
-    .info-box {
-      background: var(--card);
-      border: 1.5px solid var(--rule);
-      border-radius: 8px;
-      padding: 20px;
-    }
-    footer {
-      padding: 28px 0 40px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .mobile-bar {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      background: var(--ink);
-      padding: 10px 14px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      z-index: 40;
-    }
-    .mobile-bar a {
-      text-align: center;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 13px;
-      padding: 10px;
-      border-radius: 6px;
-    }
-    .mobile-bar .m-call { background: var(--crimson); color: #FFFDF8; }
-    .mobile-bar .m-map { background: var(--paper); color: var(--ink); }
-    @media (min-width: 760px) {
-      .nav-links { display: flex; }
-      .hero-grid { grid-template-columns: 1.2fr 0.85fr; }
-      .menu-grid { grid-template-columns: 1fr 1fr; }
-      .steps-grid { grid-template-columns: repeat(3, 1fr); }
-      .info-grid { grid-template-columns: 1fr 1fr; }
-      .mobile-bar { display: none; }
-      body { padding-bottom: 0; }
-    }
-  </style>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230B0F17%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%2338BDF8%22>G</text></svg>" />
 </head>
 <body>
-  <div class="demo-ribbon" id="demoRibbon">
-    <span data-i18n="ribbon">Concept Demo prepared for Turystyczny Bar Mleczny — built with verified public info &amp; sample placeholders.</span>
-    <button type="button" onclick="document.getElementById('demoRibbon').style.display='none'">✕</button>
-  </div>
+  <a class="skip-link" href="#main" data-i18n="skip">Przejdź do treści</a>
 
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#top">
-        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-          <rect x="2" y="2" width="32" height="32" rx="6" fill="#B8332A" stroke="#1F1B18" stroke-width="2"/>
-          <path d="M9 22h18M11 18c0-4 3-7 7-7s7 3 7 7H11z" fill="none" stroke="#FFFDF8" stroke-width="2.2" stroke-linecap="round"/>
-          <circle cx="18" cy="9" r="1.6" fill="#F7F1E3"/>
-        </svg>
-        <div>
-          <div class="brand-title">Bar Turystyczny</div>
-          <span class="brand-sub">Gdańsk • ul. Szeroka 8/10</span>
-        </div>
+  <!-- Subtle Dismissible Concept Demo Ribbon -->
+  <aside class="demo-ribbon" id="demoRibbon" role="note">
+    <div class="container demo-ribbon-inner">
+      <p>
+        <span class="pill" data-i18n="ribbonPill">PROJEKT KONCEPCYJNY</span>
+        <span data-i18n="ribbonText">Nowa wizja strony dla Bar Turystyczny (ul. Szeroka 8/10) — dane z publicznego menu bar-turystyczny.pl.</span>
+        <a href="../index.html" data-i18n="ribbonBack">← Wróć do przeglądu demo</a>
+      </p>
+      <button type="button" class="demo-ribbon-close" id="closeRibbon" aria-label="Zamknij pasek">&times;</button>
+    </div>
+  </aside>
+
+  <!-- Sticky Modernist Masthead -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Bar Turystyczny Gdańsk">
+        <span class="brand-seal" aria-hidden="true">BT<br>56</span>
+        <span class="brand-text">
+          <span class="brand-name">Bar Turystyczny</span>
+          <span class="brand-sub" data-i18n="brandSub">Gdańsk · ul. Szeroka 8/10 · Od 1956</span>
+        </span>
       </a>
-      <nav class="nav-links">
-        <a href="#menu" data-i18n="navMenu">Daily Tray Menu</a>
-        <a href="#how" data-i18n="navHow">How a Milk Bar Works</a>
-        <a href="#visit" data-i18n="navVisit">Visit &amp; Contact</a>
+
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="#tablica" data-i18n="navBoard">Tablica Dnia</a>
+        <a href="#jak-zamawiac" data-i18n="navGuide">Jak to działa</a>
+        <a href="#historia" data-i18n="navStory">Od 1956</a>
+        <a href="#wizyta" data-i18n="navVisit">Godziny i dojazd</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" class="active" data-lang="pl">PL</button>
-        <button type="button" data-lang="en">EN</button>
-        <button type="button" data-lang="de">DE</button>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Wybór języka">
+          <button type="button" class="lang-btn" data-lang="pl" aria-pressed="true">PL</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <a class="header-call" href="tel:+48583016013" aria-label="Zadzwoń +48 58 301 60 13">
+          ☎ <span data-i18n="headerCall">58 301 60 13</span>
+        </a>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <div class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="poster-badge" data-i18n="badge">Iconic Gdańsk Milk Bar • Old Town</span>
-          <h1 data-i18n="heroTitle">Honest Polish home cooking on ul. Szeroka.</h1>
-          <p class="hero-lead" data-i18n="heroLead">One of Gdańsk Old Town’s most loved traditional milk bars — steaming soups, hand-folded pierogi, and classic Polish comfort dishes served fast on a tray.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#menu" data-i18n="ctaMenu">Browse Sample Daily Tray</a>
-            <a class="btn btn-outline" href="https://maps.google.com/?q=Turystyczny+Bar+Mleczny+ul.+Szeroka+8/10+Gdansk" target="_blank" rel="noopener" data-i18n="ctaDirections">Directions (ul. Szeroka 8/10)</a>
-          </div>
+  <main id="main">
+    <!-- Full-Bleed Editorial Hero -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="./assets/img/hero-table.webp" alt="Domowy polski obiad w Barze Turystycznym: parujący żurek z jajkiem, złociste pierogi ruskie z cebulką i śmietaną, mizeria i kompot" width="1280" height="720" fetchpriority="high" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-stamp" data-i18n="heroStamp">UL. SZEROKA 8/10 · GDAŃSK · RODZINNA KUCHNIA OD 1956</div>
+        <h1 class="hero-title" data-i18n="heroTitle">Prawdziwy polski obiad w sercu Gdańska</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          Od pokoleń gotujemy od podstaw ze świeżych produktów i bez ulepszaczy — parujące zupy, ręcznie lepione pierogi, złocisty schabowy, słodkie naleśniki i domowy kompot codziennie od 8:00.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#tablica" data-i18n="ctaBoard">Dzisiejsza Tablica i ceny →</a>
+          <a class="btn btn-ghost-light" href="#jak-zamawiac" data-i18n="ctaGuide">Pierwszy raz w barze mlecznym?</a>
         </div>
-
-        <aside class="poster-card">
-          <div class="poster-card-head">
-            <div>
-              <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)" data-i18n="verifiedLabel">Verified Public Rating</div>
-              <div class="rating-big">4.4 ★</div>
-            </div>
-            <div style="text-align:right;font-size:13px;color:var(--muted)">
-              <strong style="color:var(--ink)">9,942</strong> Google reviews<br/>
-              Tripadvisor 4.2/5 (432)
-            </div>
-          </div>
-          <div class="stat-list">
-            <div class="stat-item"><span data-i18n="lblAddr">Address</span><strong>ul. Szeroka 8/10, 80-835 Gdańsk</strong></div>
-            <div class="stat-item"><span data-i18n="lblPhone">Phone</span><strong><a href="tel:+48583016013" style="color:var(--crimson);text-decoration:none">+48 58 301 60 13</a></strong></div>
-            <div class="stat-item"><span data-i18n="lblHours">Opening Hours</span><strong data-i18n="hoursPlaceholder">Owner to confirm hours</strong></div>
-            <div class="stat-item"><span data-i18n="lblStyle">Service</span><strong data-i18n="serviceStyle">Self-service tray counter</strong></div>
-          </div>
-        </aside>
       </div>
-    </div>
 
-    <section id="menu">
-      <div class="container">
-        <div class="section-eyebrow" data-i18n="menuEye">Fast Scannable Board</div>
-        <h2 data-i18n="menuTitle">Sample Daily Tray Menu</h2>
-        <div class="placeholder-banner" data-i18n="menuNotice">Sample menu — owner to confirm daily dishes &amp; exact PLN prices before launch.</div>
-        <div class="tabs" id="menuTabs"></div>
-        <div class="menu-grid" id="menuGrid"></div>
-      </div>
-    </section>
-
-    <section id="how">
-      <div class="container">
-        <div class="section-eyebrow" data-i18n="howEye">First Time in a Bar Mleczny?</div>
-        <h2 data-i18n="howTitle">How to order in 3 easy steps</h2>
-        <div class="steps-grid">
-          <div class="step-box">
-            <div class="step-num">01</div>
-            <h3 style="margin:0 0 6px" data-i18n="s1t">Pick from the board</h3>
-            <p style="margin:0;font-size:14px;color:var(--muted)" data-i18n="s1d">Check the Polish &amp; English board above before you reach the counter so you know your soup, main, and side salad.</p>
+      <div class="trust-strip">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <span class="trust-val">4.4 ★ Google</span>
+            <span class="trust-lbl" data-i18n="trustGoogle">9 942 opinie gości z Gdańska i świata</span>
           </div>
-          <div class="step-box">
-            <div class="step-num">02</div>
-            <h3 style="margin:0 0 6px" data-i18n="s2t">Order &amp; pay at the till</h3>
-            <p style="margin:0;font-size:14px;color:var(--muted)" data-i18n="s2d">Order at the cashier desk, receive your receipt/ticket, and head to the kitchen pass.</p>
+          <div class="trust-item">
+            <span class="trust-val">The Guardian · 2012</span>
+            <span class="trust-lbl" data-i18n="trustGuardian">Najciekawszy lokal kulinarny Trójmiasta wg czytelników</span>
           </div>
-          <div class="step-box">
-            <div class="step-num">03</div>
-            <h3 style="margin:0 0 6px" data-i18n="s3t">Grab a tray &amp; enjoy</h3>
-            <p style="margin:0;font-size:14px;color:var(--muted)" data-i18n="s3d">Collect your hot plates from the pass, find a seat, and return your tray when finished — classic Polish canteen hospitality.</p>
+          <div class="trust-item">
+            <span class="trust-val">Gazeta Wyborcza · 2020</span>
+            <span class="trust-lbl" data-i18n="trustGw">Nagroda specjalna wśród najlepszych firm Pomorza</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-val" data-i18n="trustHoursVal">Codziennie 8:00–18:00</span>
+            <span class="trust-lbl" data-i18n="trustHoursLbl">Śniadania od rana, gorące obiady i odbiór na telefon</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="visit">
+    <!-- Editorial Story & Signature Dishes Triptych -->
+    <section class="section" id="historia">
       <div class="container">
-        <div class="section-eyebrow" data-i18n="visitEye">Old Town Gdańsk</div>
-        <h2 data-i18n="visitTitle">Find us on ul. Szeroka</h2>
-        <div class="info-grid">
-          <div class="info-box">
-            <h3 style="margin:0 0 10px" data-i18n="contactHead">Location &amp; Contact</h3>
-            <p style="margin:0 0 8px"><strong>Turystyczny Bar Mleczny</strong><br/>ul. Szeroka 8/10, 80-835 Gdańsk, Poland</p>
-            <p style="margin:0 0 8px"><span data-i18n="lblPhone">Phone</span>: <a href="tel:+48583016013" style="color:var(--crimson);font-weight:700">+48 58 301 60 13</a></p>
-            <p style="margin:0;font-size:13.5px;color:var(--muted)" data-i18n="hoursNote">Opening hours &amp; takeaway/delivery links: Owner to confirm before going live.</p>
+        <div class="story-spread reveal">
+          <figure class="editorial-frame" style="margin:0;">
+            <img src="./assets/img/canteen-atmosphere.webp" alt="Jasne, gościnne wnętrze tradycyjnego gdańskiego baru mlecznego przy ul. Szerokiej" width="1100" height="825" decoding="async" />
+            <figcaption class="editorial-caption">
+              <span data-i18n="interiorCapLeft">Śródmieście Gdańska · ul. Szeroka 8/10</span>
+              <span data-i18n="interiorCapRight">Latem zapraszamy też do ogródka</span>
+            </figcaption>
+          </figure>
+
+          <div class="story-copy">
+            <span class="section-kicker" data-i18n="storyKicker">Od 1956 roku · Firma rodzinna</span>
+            <h2 class="section-title" data-i18n="storyTitle">Kultowy „mleczak”, w którym czas zwalnia przy gorącej zupie</h2>
+            <p data-i18n="storyP1">
+              Bar Turystyczny od dziesięcioleci wpisany jest w codzienny rytm Głównego Miasta. Dziś prowadzony jako firma rodzinna przez zgrany zespół, który zna swoich stałych gości z imienia — a latem wita podróżników z całej Polski i Europy.
+            </p>
+            <p data-i18n="storyP2">
+              Wszystko przygotowujemy na miejscu: od rana gotujemy klarowny rosół i swojską pomidorową, ręcznie lepimy pierogi, szatkujemy świeże surówki, marynujemy mięso i pieczemy domowe ciasta. Bez skrótów, bez ulepszaczy, w uczciwych cenach.
+            </p>
+
+            <div class="award-badges">
+              <div class="award-card">
+                <div class="award-year">The Guardian · 2012</div>
+                <h3 data-i18n="award1Title">Wyróżnienie czytelników</h3>
+                <p data-i18n="award1Desc">Uznany za najciekawszy punkt na kulinarnej mapie Trójmiasta w brytyjskim dzienniku.</p>
+              </div>
+              <div class="award-card">
+                <div class="award-year">Wyborcza Trójmiasto · 2020</div>
+                <h3 data-i18n="award2Title">Nagroda specjalna</h3>
+                <p data-i18n="award2Desc">W gronie firm, które przez lata współtworzą siłę i charakter Pomorza.</p>
+              </div>
+            </div>
           </div>
-          <div class="info-box">
-            <h3 style="margin:0 0 10px" data-i18n="walkHead">Walking Distance</h3>
-            <p style="margin:0 0 12px;font-size:14px;color:var(--muted)" data-i18n="walkDesc">Right in the centre of Gdańsk Main Town — 3 minutes from St. Mary’s Basilica and ul. Długa, and a short walk from the Motława waterfront.</p>
-            <a class="btn btn-primary" href="https://maps.google.com/?q=Turystyczny+Bar+Mleczny+ul.+Szeroka+8/10+Gdansk" target="_blank" rel="noopener" data-i18n="openMaps">Open in Google Maps</a>
+        </div>
+
+        <div class="dish-duo reveal">
+          <article class="dish-feature">
+            <img src="./assets/img/pierogi-close.webp" alt="Ręcznie lepione pierogi ruskie z zeszkloną cebulką i kwaśną śmietaną" width="1100" height="825" decoding="async" />
+            <div class="dish-feature-body">
+              <span class="dish-tag" data-i18n="feat1Tag">Ręcznie lepione codziennie</span>
+              <h3 data-i18n="feat1Title">Pierogi ruskie (8 szt.)</h3>
+              <p data-i18n="feat1Desc">Delikatne ciasto, doprawiony farsz z ziemniaków i twarogu, podane na gorąco z cebulką lub śmietaną.</p>
+              <div class="dish-price-row">
+                <span class="price-chip">22,00 zł</span>
+                <button type="button" class="mini-add" data-add-dish="pierogi-ruskie" data-i18n="addToTray">+ Na tackę</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-feature">
+            <img src="./assets/img/nalesniki-sweet.webp" alt="Złociste naleśniki ze śmietaną i cukrem z domowym kompotem" width="1100" height="825" decoding="async" />
+            <div class="dish-feature-body">
+              <span class="dish-tag" data-i18n="feat2Tag">Klasyk z dzieciństwa</span>
+              <h3 data-i18n="feat2Title">Naleśniki i leniwe pierogi</h3>
+              <p data-i18n="feat2Desc">Złociste naleśniki ze śmietaną i cukrem albo mięciutkie leniwe — idealne na śniadanie lub słodki obiad z kompotem.</p>
+              <div class="dish-price-row">
+                <span class="price-chip">12,00 – 14,00 zł</span>
+                <button type="button" class="mini-add" data-add-dish="nalesniki-sweet" data-i18n="addToTray">+ Na tackę</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Vintage Slatted Wall Menu Board ("Tablica Dnia") + Tray Builder -->
+    <section class="section section-linen" id="tablica">
+      <div class="container">
+        <div class="board-header-row reveal">
+          <div>
+            <span class="section-kicker" data-i18n="boardKicker">Tablica Dnia · Ceny z karty</span>
+            <h2 class="section-title" data-i18n="boardTitle">Ułóż swoją tackę przed podejściem do kasy</h2>
+            <p class="section-lead" data-i18n="boardLead">
+              Przejrzyj prawdziwe pozycje z karty Baru Turystycznego, kliknij „+”, aby policzyć dwudaniowy obiad, a gotową listę po polsku pokaż wygodnie przy kasie.
+            </p>
           </div>
+        </div>
+
+        <!-- One-Tap Preset Polish Trays -->
+        <div class="preset-bar reveal" id="presetBar" aria-label="Gotowe propozycje tacek"></div>
+
+        <div class="board-workspace">
+          <!-- Slatted Wall Letter-Board -->
+          <div class="slatted-board reveal">
+            <div class="board-top-plate">
+              <h3 class="board-top-title" data-i18n="slatHeader">BAR TURYSTYCZNY · TABLICA DNIA</h3>
+              <span class="board-top-meta" data-i18n="slatMeta">UL. SZEROKA 8/10 · PLN</span>
+            </div>
+
+            <div class="board-controls">
+              <div class="cat-tabs" role="tablist" id="catTabs" aria-label="Kategorie menu"></div>
+              <div class="filter-pills" id="filterPills"></div>
+            </div>
+
+            <ul class="board-list" id="boardList" aria-live="polite"></ul>
+
+            <div class="board-footnote" id="boardFootnote"></div>
+          </div>
+
+          <!-- Sticky Canteen Tray Estimator -->
+          <aside class="tray-panel reveal" id="trayPanel" aria-label="Twoja tacka">
+            <div class="tray-head">
+              <h3 data-i18n="trayTitle">Twoja Tacka</h3>
+              <span class="tray-count" id="trayCount">0</span>
+            </div>
+            <div class="tray-body">
+              <div class="tray-empty" id="trayEmpty" data-i18n="trayEmpty">
+                Kliknij „+” przy zupie, drugim daniu lub kompocie — policzymy orientacyjny koszt Twojego obiadu.
+              </div>
+              <ul class="tray-items" id="trayItems" hidden></ul>
+
+              <div class="tray-total-row">
+                <span class="tray-total-lbl" data-i18n="trayTotalLbl">Razem (orientacyjnie)</span>
+                <span class="tray-total-val" id="trayTotal">0,00 zł</span>
+              </div>
+
+              <div class="tray-actions">
+                <button type="button" class="btn btn-cobalt" id="showKasaBtn" disabled data-i18n="btnShowKasa">
+                  Pokaż zamówienie przy kasie (PL)
+                </button>
+                <a class="btn btn-outline" href="tel:+48583016013" data-i18n="btnCallPickup">
+                  ☎ Odbiór własny: 58 301 60 13
+                </a>
+                <button type="button" class="tray-clear" id="clearTrayBtn" hidden data-i18n="btnClearTray">Wyczyść tackę</button>
+              </div>
+              <p class="tray-disclaimer" data-i18n="trayDisclaimer">
+                Kalkulator pomocniczy na podstawie publicznego menu bar-turystyczny.pl. Płatność i odbiór na miejscu przy kasie.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Visual Guide: "First Time at a Polish Milk Bar?" -->
+    <section class="section" id="jak-zamawiac">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-kicker" data-i18n="guideKicker">Jak działa bar mleczny?</span>
+          <h2 class="section-title" data-i18n="guideTitle">Pierwszy raz w polskim barze mlecznym? To proste — 3 kroki</h2>
+          <p class="section-lead" data-i18n="guideLead">
+            Bez kelnerów, bez zadęcia i bez długiego czekania. Kolejka wygląda imponująco, ale przesuwa się błyskawicznie — dokładnie tak jak od lat 50.
+          </p>
+        </div>
+
+        <div class="steps-grid reveal">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1Title">Wybierz z tablicy</h3>
+            <p data-i18n="step1Desc">Sprawdź dzisiejsze zupy, pierogi i dodatki na ścianie lub w naszej Tablicy Dnia powyżej. Pełny obiad to zupa + danie główne + surówka i kompot.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2Title">Zamów i zapłać przy kasie</h3>
+            <p data-i18n="step2Desc">Podejdź do kasy, powiedz co wybierasz (albo pokaż kartę zamówienia z telefonu) i odbierz paragon. Przy większej kolejce ruch idzie sprawnie w kilka minut.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3Title">Odbierz z okienka i usiądź</h3>
+            <p data-i18n="step3Desc">Przekaż paragon przy wydawce, odbierz gorące talerze na tacce i zajmij stolik na sali lub w letnim ogródku. Smacznego!</p>
+          </article>
+        </div>
+
+        <div class="etiquette-bar reveal">
+          <p>
+            <strong data-i18n="tipLabel">Wskazówka lokalsów:</strong>
+            <span data-i18n="tipText">Na śniadanie wpadnij już od 8:00, a na spokojniejszy obiad przed 12:30 lub po 14:30. Dania na wynos zamówisz też telefonicznie pod 58 301 60 13.</span>
+          </p>
+          <a class="btn btn-primary" href="#tablica" data-i18n="tipCta">Zobacz tablicę →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practical Visit, Hours, Delivery & Holiday Catering -->
+    <section class="section section-linen" id="wizyta">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-kicker" data-i18n="visitKicker">Odwiedź nas na Głównym Mieście</span>
+          <h2 class="section-title" data-i18n="visitTitle">Ul. Szeroka 8/10 — dwa kroki od Motławy i Żurawia</h2>
+        </div>
+
+        <div class="visit-grid reveal">
+          <article class="visit-card">
+            <h3 data-i18n="cardAddrTitle">Adres i dojazd</h3>
+            <p class="visit-big">ul. Szeroka 8/10<br>80-835 Gdańsk</p>
+            <p data-i18n="cardAddrDesc">W samym sercu Głównego Miasta — 3 minuty pieszo od Bazyliki Mariackiej i nabrzeża Motławy.</p>
+            <div class="visit-actions">
+              <a class="btn btn-cobalt" href="https://www.google.com/maps/search/?api=1&query=Bar+Turystyczny+Szeroka+8+10+Gdansk" target="_blank" rel="noopener noreferrer" data-i18n="btnMaps">Otwórz w Google Maps ↗</a>
+            </div>
+          </article>
+
+          <article class="visit-card">
+            <h3 data-i18n="cardHoursTitle">Godziny otwarcia</h3>
+            <p class="visit-big" data-i18n="cardHoursBig">Poniedziałek – Niedziela<br>08:00 – 18:00</p>
+            <div class="status-pill status-open" id="openStatus">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="openStatusText">Sprawdzanie godzin…</span>
+            </div>
+            <p data-i18n="cardHoursDesc">Zamówienia z odbiorem własnym przyjmujemy telefonicznie.</p>
+            <div class="visit-actions">
+              <a class="btn btn-primary" href="tel:+48583016013">☎ +48 58 301 60 13</a>
+            </div>
+          </article>
+
+          <article class="visit-card">
+            <h3 data-i18n="cardDelivTitle">Dowóz i oferta świąteczna</h3>
+            <p class="visit-big" data-i18n="cardDelivBig">Pyszne.pl · Uber Eats<br>oraz dania świąteczne</p>
+            <p data-i18n="cardDelivDesc">Zamów gorący obiad z dostawą do domu lub śledź naszą coroczną Ofertę Świąteczną (ręczne pierogi, barszcz, krokiety, ryba po grecku i śledzie).</p>
+            <div class="visit-actions">
+              <a class="btn btn-outline" href="https://www.pyszne.pl/menu/turystyczny-bar" target="_blank" rel="noopener noreferrer">Pyszne.pl ↗</a>
+              <a class="btn btn-outline" href="mailto:bar.turystyczny@wp.pl" data-i18n="btnEmail">Napisz e-mail</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <strong>Turystyczny Bar Mleczny</strong> • ul. Szeroka 8/10, 80-835 Gdańsk • Concept demo built with verified public directory info &amp; sample menu placeholders.
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Bar Turystyczny · Gdańsk</p>
+          <p data-i18n="footerBio">Kultowy rodzinny bar mleczny przy ul. Szerokiej 8/10. Tradycyjna polska kuchnia od 1956 roku, codziennie 8:00–18:00.</p>
+        </div>
+        <div>
+          <h4 data-i18n="footerContact">Kontakt</h4>
+          <ul class="footer-links">
+            <li>ul. Szeroka 8/10, 80-835 Gdańsk</li>
+            <li><a href="tel:+48583016013">+48 58 301 60 13</a></li>
+            <li><a href="mailto:bar.turystyczny@wp.pl">bar.turystyczny@wp.pl</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footerLinks">Na skróty</h4>
+          <ul class="footer-links">
+            <li><a href="#tablica" data-i18n="navBoard">Tablica Dnia</a></li>
+            <li><a href="#jak-zamawiac" data-i18n="navGuide">Jak to działa</a></li>
+            <li><a href="https://www.pyszne.pl/menu/turystyczny-bar" target="_blank" rel="noopener noreferrer">Pyszne.pl ↗</a></li>
+            <li><a href="../index.html" data-i18n="ribbonBack">← Wróć do przeglądu demo</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footerNote">Koncepcja nowej strony dla Bar Turystyczny · Zweryfikowane dane z bar-turystyczny.pl</span>
+        <span>PL / EN / DE</span>
+      </div>
     </div>
   </footer>
 
-  <div class="mobile-bar">
-    <a class="m-call" href="tel:+48583016013" data-i18n="mobCall">Call +48 58 301 60 13</a>
-    <a class="m-map" href="https://maps.google.com/?q=Turystyczny+Bar+Mleczny+ul.+Szeroka+8/10+Gdansk" target="_blank" rel="noopener" data-i18n="mobMap">Directions</a>
+  <!-- Mobile Floating Tray Bar -->
+  <button type="button" class="mobile-tray-bar" id="mobileTrayBar" aria-label="Przejdź do Twojej Tacki">
+    <span id="mobileTrayLabel">Twoja Tacka (0)</span>
+    <span id="mobileTrayTotal">0,00 zł ↑</span>
+  </button>
+
+  <!-- Polish Counter Order Card Modal -->
+  <div class="kasa-modal" id="kasaModal" hidden role="dialog" aria-modal="true" aria-labelledby="kasaTitle">
+    <div class="kasa-card">
+      <div class="kasa-head">
+        <h3 id="kasaTitle" data-i18n="kasaModalTitle">Karta zamówienia przy kasie (PL)</h3>
+        <button type="button" class="kasa-close" id="closeKasa" aria-label="Zamknij">&times;</button>
+      </div>
+      <div class="kasa-body">
+        <p class="kasa-phrase">„Dzień dobry, poproszę:”</p>
+        <ul class="kasa-list" id="kasaList"></ul>
+        <div class="tray-total-row" style="margin-bottom:8px;">
+          <span class="tray-total-lbl" data-i18n="trayTotalLbl">Razem (orientacyjnie)</span>
+          <span class="tray-total-val" id="kasaTotal">0,00 zł</span>
+        </div>
+        <p class="tray-disclaimer" data-i18n="kasaHint">Pokaż ten ekran przy kasie lub przeczytaj nazwy po polsku — szybko, wygodnie i bez bariery językowej.</p>
+      </div>
+    </div>
   </div>
 
-  <script>
-    const I18N = {
-      pl: {
-        ribbon: "Wersja koncepcyjna dla Turystyczny Bar Mleczny — zweryfikowane dane publiczne i przykładowe pozycje.",
-        navMenu: "Menu dnia", navHow: "Jak zamawiać", navVisit: "Dojazd i kontakt",
-        badge: "Kultowy Bar Mleczny • Gdańsk Śródmieście",
-        heroTitle: "Domowa polska kuchnia przy ul. Szerokiej.",
-        heroLead: "Jeden z najbardziej znanych barów mlecznych w sercu Gdańska — gorące zupy, pierogi i klasyczne obiady podawane szybko i bez zbędnego zadęcia.",
-        ctaMenu: "Zobacz przykładowe menu", ctaDirections: "Dojazd (ul. Szeroka 8/10)",
-        verifiedLabel: "Zweryfikowana ocena", lblAddr: "Adres", lblPhone: "Telefon", lblHours: "Godziny otwarcia",
-        hoursPlaceholder: "Do potwierdzenia przez właściciela", lblStyle: "Obsługa", serviceStyle: "Bar samoobsługowy z tacką",
-        menuEye: "Przejrzysta tablica", menuTitle: "Przykładowe Menu Dnia",
-        menuNotice: "Przykładowe menu — właściciel potwierdza bieżące dania i ceny w PLN przed publikacją.",
-        howEye: "Pierwszy raz w barze mlecznym?", howTitle: "Jak zamówić w 3 prostych krokach",
-        s1t: "Wybierz z tablicy", s1d: "Sprawdź dania dnia po polsku, angielsku lub niemiecku jeszcze przed podejściem do kasy.",
-        s2t: "Zamów i zapłać w kasie", s2d: "Złóż zamówienie przy kasie, odbierz paragon i podejdź do okienka wydawczego.",
-        s3t: "Odbierz tackę i usiądź", s3d: "Odbierz gorący obiad z kuchni, znajdź stolik i odnieś tackę po posiłku.",
-        visitEye: "Główne Miasto Gdańsk", visitTitle: "Znajdź nas przy ul. Szerokiej",
-        contactHead: "Lokalizacja i kontakt", hoursNote: "Godziny otwarcia i linki do zamówień na wynos: do potwierdzenia przez właściciela.",
-        walkHead: "W samym centrum", walkDesc: "3 minuty pieszo od Bazyliki Mariackiej i ul. Długiej oraz kilka kroków od nabrzeża Motławy.",
-        openMaps: "Otwórz w Google Maps", mobCall: "Zadzwoń", mobMap: "Nawiguj"
-      },
-      en: {
-        ribbon: "Concept Demo prepared for Turystyczny Bar Mleczny — built with verified public info & sample placeholders.",
-        navMenu: "Daily Tray Menu", navHow: "How a Milk Bar Works", navVisit: "Visit & Contact",
-        badge: "Iconic Gdańsk Milk Bar • Old Town",
-        heroTitle: "Honest Polish home cooking on ul. Szeroka.",
-        heroLead: "One of Gdańsk Old Town’s most loved traditional milk bars — steaming soups, hand-folded pierogi, and classic Polish comfort dishes served fast on a tray.",
-        ctaMenu: "Browse Sample Daily Tray", ctaDirections: "Directions (ul. Szeroka 8/10)",
-        verifiedLabel: "Verified Public Rating", lblAddr: "Address", lblPhone: "Phone", lblHours: "Opening Hours",
-        hoursPlaceholder: "Owner to confirm hours", lblStyle: "Service", serviceStyle: "Self-service tray counter",
-        menuEye: "Fast Scannable Board", menuTitle: "Sample Daily Tray Menu",
-        menuNotice: "Sample menu — owner to confirm daily dishes & exact PLN prices before launch.",
-        howEye: "First Time in a Bar Mleczny?", howTitle: "How to order in 3 easy steps",
-        s1t: "Pick from the board", s1d: "Check the Polish, English, or German board before reaching the counter so you know your soup, main, and salad.",
-        s2t: "Order & pay at the till", s2d: "Order at the cashier desk, receive your receipt/ticket, and step over to the kitchen pass.",
-        s3t: "Grab a tray & enjoy", s3d: "Collect your hot plates from the pass, find a seat, and return your tray when finished.",
-        visitEye: "Old Town Gdańsk", visitTitle: "Find us on ul. Szeroka",
-        contactHead: "Location & Contact", hoursNote: "Opening hours & delivery links: Owner to confirm before going live.",
-        walkHead: "Walking Distance", walkDesc: "Right in the centre of Gdańsk Main Town — 3 minutes from St. Mary’s Basilica and ul. Długa, and a short walk from the Motława waterfront.",
-        openMaps: "Open in Google Maps", mobCall: "Call +48 58 301 60 13", mobMap: "Directions"
-      },
-      de: {
-        ribbon: "Konzept-Demo für Turystyczny Bar Mleczny — erstellt mit geprüften öffentlichen Daten & Beispiel-Platzhaltern.",
-        navMenu: "Tageskarte", navHow: "So funktioniert’s", navVisit: "Anfahrt & Kontakt",
-        badge: "Kult-Milchbar • Danzig Altstadt",
-        heroTitle: "Ehrliche polnische Hausmannskost in der ul. Szeroka.",
-        heroLead: "Eine der beliebtesten traditionellen Milchbars der Danziger Altstadt — heiße Suppen, Pierogi und polnische Klassiker schnell am Tresen serviert.",
-        ctaMenu: "Beispiel-Tageskarte ansehen", ctaDirections: "Route (ul. Szeroka 8/10)",
-        verifiedLabel: "Geprüfte Bewertung", lblAddr: "Adresse", lblPhone: "Telefon", lblHours: "Öffnungszeiten",
-        hoursPlaceholder: "Zeiten durch Inhaber zu bestätigen", lblStyle: "Service", serviceStyle: "Selbstbedienung mit Tablett",
-        menuEye: "Schnelle Übersicht", menuTitle: "Beispiel-Tageskarte",
-        menuNotice: "Beispielkarte — Inhaber bestätigt Tagesgerichte & genaue PLN-Preise vor dem Start.",
-        howEye: "Zum ersten Mal in einer Milchbar?", howTitle: "In 3 Schritten bestellen",
-        s1t: "Gericht auswählen", s1d: "Wählen Sie Suppe, Hauptgericht und Beilage vorab auf Polnisch, Englisch oder Deutsch.",
-        s2t: "An der Kasse bezahlen", s2d: "Bestellen und zahlen Sie an der Kasse und nehmen Sie Ihren Bon mit zur Ausgabe.",
-        s3t: "Tablett holen & genießen", s3d: "Holen Sie Ihr warmes Essen an der Durchreiche ab und bringen Sie das Tablett danach zurück.",
-        visitEye: "Danziger Rechtstadt", visitTitle: "Besuchen Sie uns in der ul. Szeroka",
-        contactHead: "Standort & Kontakt", hoursNote: "Öffnungszeiten & Lieferlinks: vor Veröffentlichung durch den Inhaber zu bestätigen.",
-        walkHead: "Zentrale Lage", walkDesc: "Nur 3 Gehminuten von der Marienkirche und der Langgasse (ul. Długa) sowie wenige Schritte von der Mottlau.",
-        openMaps: "In Google Maps öffnen", mobCall: "Anrufen", mobMap: "Route"
-      }
-    };
-
-    const MENU = {
-      soups: {
-        label: { pl: "Zupy", en: "Soups", de: "Suppen" },
-        items: [
-          { name: { pl: "Żurek z jajkiem i kiełbasą", en: "Żurek (Sour Rye Soup)", de: "Żurek (Sauerteigsuppe)" }, desc: { pl: "Tradycyjny żur na zakwasie z jajkiem i kiełbasą.", en: "Classic fermented rye soup with boiled egg and Polish sausage.", de: "Klassische polnische Sauerteigsuppe mit Ei und Wurst." }, tag: "Classic" },
-          { name: { pl: "Zupa pomidorowa z makaronem", en: "Tomato Soup with Noodles", de: "Tomatensuppe mit Nudeln" }, desc: { pl: "Domowa pomidorowa na wywarze warzywno-mięsnym.", en: "Homestyle creamy tomato broth with fine egg noodles.", de: "Hausgemachte Tomatensuppe mit feinen Nudeln." }, tag: "Family favourite" },
-          { name: { pl: "Barszcz czerwony", en: "Red Beetroot Borscht", de: "Roter Borschtsch" }, desc: { pl: "Aromatyczny czysty barszcz z majerankiem.", en: "Clear ruby beetroot broth seasoned with marjoram and garlic.", de: "Klarer Rote-Bete-Borschtsch mit Majoran." }, tag: "Vegetarian" }
-        ]
-      },
-      pierogi: {
-        label: { pl: "Pierogi i kluski", en: "Pierogi & Dumplings", de: "Pierogi & Klöße" },
-        items: [
-          { name: { pl: "Pierogi ruskie", en: "Pierogi Ruskie", de: "Pierogi Ruskie" }, desc: { pl: "Z ziemniakami, twarogiem i zeszkloną cebulką.", en: "Potato and farmer’s cheese dumplings topped with caramelised onion.", de: "Teigtaschen mit Kartoffel-Quark-Füllung und Röstzwiebeln." }, tag: "Vegetarian" },
-          { name: { pl: "Pierogi z mięsem", en: "Meat Pierogi", de: "Pierogi mit Fleisch" }, desc: { pl: "Tradycyjny farsz mięsny podawany z okrasą.", en: "Savoury slow-cooked meat filling with crispy onion topping.", de: "Herzhafte Fleischfüllung mit Zwiebelschmelze." }, tag: "House staple" },
-          { name: { pl: "Kopytka / leniwe", en: "Polish Potato Gnocchi (Kopytka)", de: "Polnische Kartoffelklößchen" }, desc: { pl: "Miękkie kluski ziemniaczane na słono lub na słodko.", en: "Pillowy potato dumplings served savoury or sweet with buttered crumbs.", de: "Weiche Kartoffelklößchen, herzhaft oder süß." }, tag: "Comfort" }
-        ]
-      },
-      mains: {
-        label: { pl: "Drugie dania", en: "Hot Mains", de: "Hauptgerichte" },
-        items: [
-          { name: { pl: "Kotlet schabowy z ziemniakami", en: "Kotlet Schabowy", de: "Polnisches Schweineschnitzel" }, desc: { pl: "Chrupiący schab w panierce z ziemniakami i surówką.", en: "Crisp breaded pork cutlet with boiled potatoes and fresh slaw.", de: "Knusprig paniertes Schweineschnitzel mit Kartoffeln und Krautsalat." }, tag: "Polish icon" },
-          { name: { pl: "Naleśniki z serem", en: "Sweet Cheese Crêpes (Naleśniki)", de: "Pfannkuchen mit Quark" }, desc: { pl: "Cienkie naleśniki z delikatnym twarożkiem waniliowym.", en: "Thin golden crêpes filled with lightly sweetened vanilla curd cheese.", de: "Dünne Pfannkuchen mit süßer Vanille-Quarkfüllung." }, tag: "Vegetarian" },
-          { name: { pl: "Kompot owocowy", en: "Stewed Fruit Kompot", de: "Hausgemachtes Fruchtkompott" }, desc: { pl: "Klasyczny domowy napój z sezonowych owoców.", en: "Traditional Polish home-stewed seasonal fruit drink.", de: "Traditionelles polnisches Fruchtgetränk." }, tag: "Drink" }
-        ]
-      }
-    };
-
-    let lang = 'pl';
-    let activeTab = 'soups';
-
-    function renderMenu() {
-      const tabsEl = document.getElementById('menuTabs');
-      const gridEl = document.getElementById('menuGrid');
-      tabsEl.innerHTML = Object.entries(MENU).map(([k, v]) =>
-        `<button type="button" class="tab-btn ${k === activeTab ? 'active' : ''}" onclick="setTab('${k}')">${v.label[lang]}</button>`
-      ).join('');
-      const priceLabel = lang === 'pl' ? 'Cena: do potw.' : lang === 'de' ? 'Preis: n. Best.' : 'Price: TBC';
-      gridEl.innerHTML = MENU[activeTab].items.map(item => `
-        <article class="dish-card">
-          <div>
-            <h3 class="dish-name">${item.name[lang]}</h3>
-            <p class="dish-desc">${item.desc[lang]}</p>
-            <span class="dish-tag">${item.tag}</span>
-          </div>
-          <div class="dish-price">${priceLabel}</div>
-        </article>
-      `).join('');
-    }
-
-    window.setTab = (k) => { activeTab = k; renderMenu(); };
-
-    function setLang(l) {
-      lang = l;
-      document.documentElement.lang = l;
-      document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.dataset.i18n;
-        if (I18N[l][key]) el.textContent = I18N[l][key];
-      });
-      renderMenu();
-    }
-
-    document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-    setLang('pl');
-  </script>
+  <script src="./js/app.js" defer></script>
 </body>
 </html>
